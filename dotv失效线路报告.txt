@@ -3,308 +3,178 @@ dotv 直播源可用性检测报告
 探测并发 64 | 超时 7s
 注意: HTTP 探测仅验证地址可达, 不代表画面内容一定正常。
 
-===== 央视 ===== 失效 34 条
-[失效] CCTV1  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1695.m3u8
+===== 央视 ===== 失效 18 条
+[失效] CGTN  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/18/live.m3u8
 [失效] CCTV1  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/1/live.m3u8
-[失效] CCTV2  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1696.m3u8
 [失效] CCTV2  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/2/live.m3u8
-[失效] CCTV3  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1697.m3u8
 [失效] CCTV3  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/3/live.m3u8
-[失效] CCTV4  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1698.m3u8
 [失效] CCTV4  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/4/live.m3u8
-[失效] CCTV5  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1699.m3u8
 [失效] CCTV5  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/5/live.m3u8
-[失效] CCTV5+  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1700.m3u8
 [失效] CCTV5+  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/6/live.m3u8
 [失效] CCTV6  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/7/live.m3u8
 [失效] CCTV7  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/8/live.m3u8
-[失效] CCTV8  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1703.m3u8
-[失效] CCTV8  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.173:7256
 [失效] CCTV8  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/9/live.m3u8
-[失效] CCTV9  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1704.m3u8
 [失效] CCTV9  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/10/live.m3u8
-[失效] CCTV10  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1705.m3u8
-[失效] CCTV10  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.241:7800
 [失效] CCTV10  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/11/live.m3u8
-[失效] CCTV11  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1706.m3u8
 [失效] CCTV11  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/12/live.m3u8
 [失效] CCTV12  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/13/live.m3u8
-[失效] CCTV13  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.35:4392
 [失效] CCTV13  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/14/live.m3u8
 [失效] CCTV14  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/15/live.m3u8
-[失效] CCTV15  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1710.m3u8
 [失效] CCTV15  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/16/live.m3u8
-[失效] CCTV16  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1711.m3u8
 [失效] CCTV16  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/17/live.m3u8
-[失效] CCTV17  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.178:7296
-[失效] CGTN  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/18/live.m3u8
 
-===== 卫视 ===== 失效 44 条
-[失效] 北京卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1713.m3u8
-[失效] 东方卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1714.m3u8
+===== 卫视 ===== 失效 15 条
 [失效] 东方卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/29/live.m3u8
-[失效] 浙江卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1715.m3u8
-[失效] 浙江卫视  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/32/live.m3u8
-[失效] 江苏卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1716.m3u8
 [失效] 江苏卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/31/live.m3u8
-[失效] 湖南卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1717.m3u8
-[失效] 湖南卫视  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/30/live.m3u8
-[失效] 广东卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1718.m3u8
 [失效] 广东卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/34/live.m3u8
-[失效] 深圳卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1719.m3u8
-[失效] 深圳卫视  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/37/live.m3u8
-[失效] 天津卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1720.m3u8
-[失效] 安徽卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1721.m3u8
-[失效] 安徽卫视  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/40/live.m3u8
-[失效] 山东卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1722.m3u8
-[失效] 山东卫视  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/35/live.m3u8
-[失效] 辽宁卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1723.m3u8
-[失效] 河北卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1724.m3u8
 [失效] 河北卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/33/live.m3u8
-[失效] 河南卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1725.m3u8
-[失效] 江西卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1726.m3u8
-[失效] 四川卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1727.m3u8
-[失效] 重庆卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1728.m3u8
-[失效] 重庆卫视  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.31:6176
-[失效] 贵州卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1729.m3u8
-[失效] 贵州卫视  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/39/live.m3u8
-[失效] 湖北卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1730.m3u8
 [失效] 湖北卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/36/live.m3u8
-[失效] 广西卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1731.m3u8
-[失效] 东南卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1732.m3u8
 [失效] 东南卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/20/live.m3u8
-[失效] 海南卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1733.m3u8
 [失效] 海南卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/27/live.m3u8
-[失效] 青海卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1734.m3u8
-[失效] 吉林卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1735.m3u8
-[失效] 厦门卫视  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/28/live.m3u8
-[失效] 湖南卫视4K  (HTTP Error 403: Forbidden)
-        http://45.192.97.170:8880/play/20.m3u8
-[失效] 陕西卫视  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.88:6576
 [失效] 黑龙江卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/38/live.m3u8
-[失效] 云南卫视  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.89:6584
-[失效] 云南卫视  ([Errno 104] Connection reset by peer)
-        http://121.237.244.68:8888/rtp/239.49.1.235:6000
-[失效] 山西卫视  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.95:6632
+[失效] 安徽卫视  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/40/live.m3u8
+[失效] 山东卫视  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/35/live.m3u8
+[失效] 浙江卫视  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/32/live.m3u8
+[失效] 深圳卫视  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/37/live.m3u8
+[失效] 湖南卫视  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/30/live.m3u8
+[失效] 贵州卫视  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/39/live.m3u8
+[失效] 厦门卫视  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/28/live.m3u8
 
-===== 其他 ===== 失效 137 条
-[失效] 黑龙江视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1736.m3u8
-[失效] WTA 精彩回顾：斯维托丽娜 vs 穆霍娃 【回放】斯维托丽娜2-1穆霍娃（蔡凯臣） 12:00  (timed out)
-        http://8.137.121.66:20241/969365575
-[失效] CitySPEN极限运动国际公开赛 极限运动国际公开赛Day2 轮滑/滑板车 08:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969726098
-[失效] CitySPEN极限运动国际公开赛 极限运动国际公开赛Day2 滑板U型池 13:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969726108
-[失效] BWF 郡司莉子PK革通 因陀罗/华金出战 1号场地 14:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969704694
-[失效] BWF 郡司莉子PK革通 因陀罗/华金出战 1号场地英文视角 14:30  (timed out)
-        http://8.137.121.66:20241/969704769
-[失效] 永劫无间世界冠军赛 三排败者组突围晋级 清流播出 16:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969665817
-[失效] UFC格斗马拉松 解锁播时任务 赢万份会员+限量周边 格斗马拉松 00:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969609373
-[失效] MLP亚洲匹克球超级联赛 马来猛虎主场一日双赛 清流播出 18:00  (timed out)
-        http://8.137.121.66:20241/969393328
-[失效] 世界跆拳道大奖赛 世界跆拳道大奖赛总决赛阿斯塔纳站第一日 解说 18:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969783846
-[失效] 川超 广安板楯蛮队VS巴中红叶队 赛场原声 18:35  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969735387
-[失效] 川超 绵阳九洲长虹队VS泸州窖香队 赛场原声 18:35  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969735235
-[失效] 川超 攀枝花阳光钢城队VS达州川汉子队 赛场原声 18:35  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969735247
-[失效] 川超 眉山射天狼队VS资阳中国牙谷队 赛场原声 18:35  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969735257
-[失效] 川超 内江重龍酒队VS南充丝绸源点队 赛场原声 18:35  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969735304
-[失效] 川超 广元剑门雄关队VS遂宁沱牌舍得队 赛场原声 18:35  (timed out)
-        http://8.137.121.66:20241/969735322
-[失效] 粤超 深圳VS东莞 普通话 19:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969139267
-[失效] 粤超 深圳VS东莞 粤语 19:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969814211
-[失效] 粤超 深圳VS东莞 清流 19:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969814294
-[失效] 徽BA 滁州VS合肥 赛场原声 19:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969322020
-[失效] WTA 精彩回顾：萨巴伦卡 vs 斯维托丽娜 郭丰庆 19:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969609360
-[失效] 国际乒联混合团体世界杯 小马哥、徐晨皓、侯英超、马特现场解签 小马哥 徐晨皓 侯英超 马特 19:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969667010
-[失效] 齐鲁女超 山东省女子足球城市超级联赛开幕式 赛场原声 19:20  (timed out)
-        http://8.137.121.66:20241/969554936
-[失效] CBA经典赛事 中国篮球放映室：中国vs中国台北 杨健 杨毅 郭艾伦 19:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969094999
-[失效] 中国篮球城市冠军联赛 广东vs江西 清流播出 19:25  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969291913
-[失效] WCBA 武汉盛帆黄鹤VS石家庄英励 解说 19:20  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969323464
-[失效] WCBA 武汉盛帆黄鹤VS石家庄英励 赛场原声 19:20  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969323473
-[失效] WCBA 四川远达美乐VS江苏南钢 解说 19:20  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969323335
-[失效] WCBA 四川远达美乐VS江苏南钢 赛场原声 19:20  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969323355
-[失效] WCBA 山西竹叶青酒VS上海浦发银行 解说 19:20  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969323440
-[失效] WCBA 山西竹叶青酒VS上海浦发银行 赛场原声 19:20  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969323449
-[失效] 浙BA 富阳VS云和 赛场原声 19:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969696135
-[失效] 浙BA 瑞安VS绍兴 赛场原声 19:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969696128
-[失效] 琼超 儋州VS海口 赛场原声 19:35  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969698144
-[失效] 琼超 保亭VS陵水 赛场原声 19:35  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969698135
-[失效] 琼超 万宁VS五指山 赛场原声 19:35  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969698124
-[失效] 琼超 乐东VS琼中 赛场原声 19:35  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969779536
-[失效] 永川国际女足锦标赛 中国女足VS泰国女足 兰子非 贺宇 19:20  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969777569
-[失效] 乒乓球经典赛事 莎头组合3-0松岛/大藤 王曼昱速胜张本美和 经典赛事 20:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969579882
-[失效] 斯诺克 马克·塞尔比VS马修·塞尔特 同播2号桌 21:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969547719
-[失效] 斯诺克 马克·威廉姆斯VS斯蒂芬·马奎尔 威廉姆斯vs马奎尔 21:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969547719
-[失效] 意甲 弗罗西诺内VS帕尔马 梁祥宇 21:45  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969785013
-[失效] CBA 《球你别说了》女士之夜 李钰博 拜月宁 魏欣怡 廖昕阳 22:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969665862
-[失效] 德甲 帕德博恩VS沙尔克04 刘洪新 22:15  (timed out)
-        http://8.137.121.66:20241/969777052
-[失效] 德甲 科隆VS埃尔沃斯贝格 马延峰 22:15  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969777084
-[失效] 德甲 美因茨VS柏林联 赛场原声 22:15  (timed out)
-        http://8.137.121.66:20241/969777183
-[失效] 英超 曼联VS布伦特福德 娄一晨 赵鹏 邵凌霄 22:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969779575
-[失效] 英超 利兹联VS考文垂 黄航 22:45  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969779683
-[失效] 西甲 马拉加VS毕尔巴鄂竞技 兰子非 23:00  (timed out)
-        http://8.137.121.66:20241/969778049
-[失效] 西甲 马拉加VS毕尔巴鄂竞技 赛场原声 23:00  (timed out)
-        http://8.137.121.66:20241/969778109
-[失效] 意甲 都灵VS拉齐奥 涂远 鲁靖明 00:45  (timed out)
-        http://8.137.121.66:20241/969784921
-[失效] 德甲 斯图加特VS法兰克福 吴子越 01:15  (timed out)
-        http://8.137.121.66:20241/969777020
-[失效] 斯诺克 常冰玉VS周跃龙 威尔逊vs范争一 03:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969547816
-[失效] 斯诺克 凯伦·威尔逊VS范争一 威尔逊vs范争一 03:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969547816
-[失效] 法甲 巴黎圣日耳曼VS洛里昂 鹿中原 王宇 03:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969777714
-[失效] 法甲 勒阿弗尔VS斯特拉斯堡 张天翼 03:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969777469
-[失效] 意甲 国际米兰VS热那亚 刘腾 贺宇 03:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969785226
-[失效] 法甲 尼斯VS特鲁瓦 邵煊 03:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969777581
-[失效] 法甲 勒芒VS里尔 刘一臻 03:30  (timed out)
-        http://8.137.121.66:20241/969777541
-[失效] 马拉松系列赛 2026肇庆马拉松 清流播出 06:15  (HTTP Error 604: status code 604)
+===== 其他 ===== 失效 159 条
+[失效] 男篮世预赛 爱沙尼亚VS法国 全场回放（赛场原声） 00:50  (timed out)
+        http://8.137.121.66:20241/969832354
+[失效] 男篮世预赛 瑞典VS匈牙利 全场回放（赛场原声） 01:50  (timed out)
+        http://8.137.121.66:20241/969828805
+[失效] 男篮世预赛 斯洛文尼亚VS芬兰 全场回放（姜帆） 02:50  (timed out)
+        http://8.137.121.66:20241/969831172
+[失效] 德甲 云达不莱梅VS门兴格拉德巴赫 全场回放（李霄） 03:15  (timed out)
+        http://8.137.121.66:20241/969828286
+[失效] 意甲 威尼斯VS博洛尼亚 全场回放（张昊泽） 03:30  (timed out)
+        http://8.137.121.66:20241/969829970
+[失效] 西甲 莱万特VS桑坦德竞技 全场回放（洪宇青） 03:45  (timed out)
+        http://8.137.121.66:20241/969830069
+[失效] CitySPEN极限运动国际公开赛 极限运动国际公开赛Day2 2026极限运动国际公开赛全场回放：滑板U型池（官方解说） 13:30  (timed out)
+        http://8.137.121.66:20241/969846591
+[失效] NBA 猛龙VS篮网 全场回放（董倡硕） 08:25  (timed out)
+        http://8.137.121.66:20241/969836187
+[失效] NBA 步行者VS76人 全场回放（徐秦威、陈正昊、魏欣怡） 08:25  (timed out)
+        http://8.137.121.66:20241/969836315
+[失效] NBA 步行者VS76人 全场回放（英文原声） 08:25  (timed out)
+        http://8.137.121.66:20241/969838304
+[失效] 齐鲁女超 东区体育馆day1 2026山东省女子足球城市超级联赛C组第1轮全场回放：日照7:0临沂（赛场原声） 08:30  (timed out)
+        http://8.137.121.66:20241/969838390
+[失效] 齐鲁女超 东区体育馆day1 2026山东省女子足球城市超级联赛C组第2轮全场回放：菏泽1:3日照（赛场原声） 08:30  (timed out)
+        http://8.137.121.66:20241/969844147
+[失效] 齐鲁女超 东区体育馆day1 2026山东省女子足球城市超级联赛C组第2轮全场回放：临沂3:1烟台（赛场原声） 08:30  (timed out)
+        http://8.137.121.66:20241/969845733
+[失效] 齐鲁女超 北区体育馆day1 2026山东省女子足球城市超级联赛B组第2轮全场回放：潍坊1:2聊城（赛场原声） 08:30  (timed out)
+        http://8.137.121.66:20241/969841571
+[失效] 齐鲁女超 北区体育馆day1 2026山东省女子足球城市超级联赛D组第2轮全场回放：泰安1:4淄博（赛场原声） 08:30  (timed out)
+        http://8.137.121.66:20241/969845320
+[失效] NBA 太阳VS独行侠 全场回放（英文原声） 09:55  (timed out)
+        http://8.137.121.66:20241/969841362
+[失效] NBA 快船VS鹈鹕 全场回放（英文原声） 10:25  (timed out)
+        http://8.137.121.66:20241/969842752
+[失效] NBA 开拓者VS勇士 全场回放（拜月宁、邢晨） 10:00  (timed out)
+        http://8.137.121.66:20241/969840364
+[失效] BWF 郡司莉子1-2革通 因陀罗/华金晋级 【回放】胡达1-2夏尔马（余博洋） 19:00  (timed out)
+        http://8.137.121.66:20241/969847388
+[失效] BWF 郡司莉子1-2革通 因陀罗/华金晋级 【全场回放】一号场地全场回放（英文视角）（一） 19:00  (timed out)
+        http://8.137.121.66:20241/969846284
+[失效] BWF 郡司莉子1-2革通 因陀罗/华金晋级 2026BWF赛德莫迪羽毛球国际赛第五日一号场地全场回放（英文视角）（二） 19:00  (timed out)
+        http://8.137.121.66:20241/969858310
+[失效] UIM系列赛 UIM动力冲浪板世锦赛Day1 2026年UIM动力冲浪板世锦赛Day1全场回放（官方解说） 14:55  (timed out)
+        http://8.137.121.66:20241/969845805
+[失效] 琼超 白沙VS屯昌 全场回放 15:30  (timed out)
+        http://8.137.121.66:20241/969846126
+[失效] 越野系列赛 E-POWER CROSS广州站Day1 2026E-POWER CROSS广州站Day1全场回放（官方解说）（一） 10:15  (timed out)
+        http://8.137.121.66:20241/969842514
+[失效] 徽青赛 合肥VS蚌埠 全场回放 15:30  (timed out)
+        http://8.137.121.66:20241/969846731
+[失效] 国际乒联混合团体世界杯 【抽签】强队云集！中韩法同组 全场回放（高文清） 16:00  (timed out)
+        http://8.137.121.66:20241/969844030
+[失效] MLP亚洲匹克球超级联赛 马来猛虎主场一日双赛 2026MLP亚洲匹克球超级联赛小组赛回放：马来猛虎3-1马尼拉太阳神（赛场原声） 19:30  (timed out)
+        http://8.137.121.66:20241/969851723
+[失效] 川超 攀枝花阳光钢城队VS达州川汉子队 全场回放 18:35  (timed out)
+        http://8.137.121.66:20241/969854041
+[失效] WTA 精彩回顾：萨巴伦卡 vs 斯维托丽娜 【回放】萨巴伦卡1-2斯维托丽娜（郭丰庆） 19:00  (timed out)
+        http://8.137.121.66:20241/969414539
+[失效] WCBA 山西竹叶青酒VS上海浦发银行 全场回放（官方解说） 19:20  (timed out)
+        http://8.137.121.66:20241/969850629
+[失效] 琼超 儋州VS海口 全场回放 19:35  (timed out)
+        http://8.137.121.66:20241/969851796
+[失效] 德甲 科隆VS埃尔沃斯贝格 全场回放（马延峰） 22:15  (timed out)
+        http://8.137.121.66:20241/969856844
+[失效] 德甲 汉堡VS拜仁慕尼黑 全场回放（AI观赛） 22:25  (timed out)
+        http://8.137.121.66:20241/969857613
+[失效] 德甲 汉堡VS拜仁慕尼黑 全场回放（智能解说） 22:25  (timed out)
+        http://8.137.121.66:20241/969857637
+[失效] 英超 利兹联VS考文垂 全场回放（黄航） 22:45  (timed out)
+        http://8.137.121.66:20241/969858389
+[失效] 意甲 都灵VS拉齐奥 全场回放（涂远、鲁靖明） 00:45  (timed out)
+        http://8.137.121.66:20241/969861641
+[失效] 斯诺克 常冰玉VS周跃龙 解说：小罗 03:00  (timed out)
+        http://8.137.121.66:20241/969809988
+[失效] 法甲 勒芒VS里尔 全场回放（刘一臻） 03:30  (timed out)
+        http://8.137.121.66:20241/969867392
+[失效] NBA 奇才VS魔术 罗森 05:55  (timed out)
+        http://8.137.121.66:20241/969578294
+[失效] 马拉松系列赛 2026肇庆马拉松 清流播出 06:15  (timed out)
         http://8.137.121.66:20241/969783732
-[失效] NBA 黄蜂VS篮网 英文原声 06:55  (timed out)
-        http://8.137.121.66:20241/969578548
-[失效] 中国自行车运动协会系列赛 中国自行车运动骑游大会广州增城站 山系列·广州增城站 07:00  (timed out)
+[失效] 中国自行车运动协会系列赛 中国自行车运动骑游大会广州增城站 山系列·广州增城站 07:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969703997
-[失效] 中国自行车运动协会系列赛 中国公路自行车公开赛总决赛(怒江·泸水) 怒江·泸水 07:30  (HTTP Error 604: status code 604)
+[失效] 国际自盟场地自行车世锦赛 国际自盟场地自行车世锦赛-2 解说 07:29  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969845394
+[失效] 中国自行车运动协会系列赛 中国公路自行车公开赛总决赛(怒江·泸水) 怒江·泸水 07:30  (timed out)
         http://8.137.121.66:20241/969734665
-[失效] 马拉松系列赛 千岛湖马拉松 清流播出 07:15  (HTTP Error 604: status code 604)
+[失效] 马拉松系列赛 千岛湖马拉松 清流播出 07:15  (timed out)
         http://8.137.121.66:20241/969783743
-[失效] 马拉松系列赛 中国移动2026乐山双遗马拉松 清流播出 07:15  (HTTP Error 604: status code 604)
+[失效] 马拉松系列赛 中国移动2026乐山双遗马拉松 清流播出 07:15  (timed out)
         http://8.137.121.66:20241/969785680
 [失效] 马拉松系列赛 长荡湖马拉松 清流播出 07:15  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969788322
-[失效] 中国自行车运动协会系列赛 中国公路自行车职业联赛（总决赛儋州站） 总决赛儋州站 07:50  (HTTP Error 604: status code 604)
+[失效] 中国自行车运动协会系列赛 中国公路自行车职业联赛（总决赛儋州站） 总决赛儋州站 07:50  (timed out)
         http://8.137.121.66:20241/969734673
-[失效] 齐鲁女超 东区体育馆day2 赛场原声 08:00  (timed out)
+[失效] 齐鲁女超 东区体育馆day2 赛场原声 08:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969554704
 [失效] 齐鲁女超 北区体育馆day2 赛场原声 08:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969554721
 [失效] CitySPEN极限运动国际公开赛 极限运动国际公开赛Day3 轮滑/滑板车 08:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969726141
-[失效] CitySPEN极限运动国际公开赛 极限运动国际公开赛Day3 滑板U型池 12:30  (timed out)
+[失效] CitySPEN极限运动国际公开赛 极限运动国际公开赛Day3 滑板U型池 12:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969726158
 [失效] 马拉松系列赛 黄山马拉松 清流播出 07:45  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969783757
@@ -318,23 +188,35 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/969751721
 [失效] RAF RAF第15期：宋亚东VS赛胡多 英文原声 08:50  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969751847
-[失效] 中国体育舞蹈联合会系列赛 全国体育舞蹈锦标赛暨舞蹈强身恰恰恰系列活动 主场馆 08:55  (timed out)
+[失效] 中国体育舞蹈联合会系列赛 全国体育舞蹈锦标赛暨舞蹈强身恰恰恰系列活动 主场馆 08:55  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969785648
+[失效] 中国体育舞蹈联合会系列赛 全国体育舞蹈锦标赛暨舞蹈强身恰恰恰系列活动 主场馆 08:55  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969785617
 [失效] 中国体育舞蹈联合会系列赛 全国体育舞蹈锦标赛暨舞蹈强身恰恰恰系列活动 副场馆 08:55  (timed out)
         http://8.137.121.66:20241/969790274
-[失效] NBA 公牛VS步行者 王冠证 郭维盛 刘潇涵 08:30  (timed out)
-        http://8.137.121.66:20241/969578613
-[失效] NBA 公牛VS步行者 英文原声 08:55  (timed out)
-        http://8.137.121.66:20241/969578649
-[失效] NBA 雄鹿VS雷霆 邵化谦 闫宇峰 季孟年 08:30  (timed out)
-        http://8.137.121.66:20241/969578689
+[失效] 中国体育舞蹈联合会系列赛 全国体育舞蹈锦标赛暨舞蹈强身恰恰恰系列活动 副场馆 08:55  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969790273
 [失效] 马拉松系列赛 奉贤海湾森林半程马拉松 清流播出 08:45  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969783770
-[失效] WTA 精彩回顾：佩古拉 vs 安德列娃 王东、王蔷、张浩 12:00  (HTTP Error 604: status code 604)
+[失效] 国际乒联混合团体世界杯 第一日热身区 热身区 10:00  (timed out)
+        http://8.137.121.66:20241/969849794
+[失效] 国际乒联混合团体世界杯 国乒力争开门红 日本PK俄罗斯 朱子恒 徐晨皓 马特 10:00  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969849554
+[失效] 国际乒联混合团体世界杯 国乒力争开门红 日本PK俄罗斯 张靖松 11:00  (timed out)
+        http://8.137.121.66:20241/969849622
+[失效] 国际乒联混合团体世界杯 国乒力争开门红 日本PK俄罗斯 侯英超 13:00  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969849693
+[失效] 国际乒联混合团体世界杯 国乒力争开门红 日本PK俄罗斯 王睿涓 13:00  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969849655
+[失效] 国际乒联混合团体世界杯 国乒力争开门红 日本PK俄罗斯 赵曦 13:00  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969849728
+[失效] 国际乒联混合团体世界杯 国乒力争开门红 日本PK俄罗斯 热身区 10:00  (timed out)
+        http://8.137.121.66:20241/969849794
+[失效] WTA 精彩回顾：佩古拉 vs 安德列娃 王东、王蔷、张浩 12:00  (timed out)
         http://8.137.121.66:20241/969609376
 [失效] UIM系列赛 UIM动力冲浪板世锦赛Day2 解说 12:45  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969724877
-[失效] 青岛城市足球争霸赛 平度市vs市北区 清流播出 13:20  (timed out)
+[失效] 青岛城市足球争霸赛 平度市vs市北区 清流播出 13:20  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969778697
 [失效] 国际马联场地障碍世界杯 1.50M级别浪琴表世界杯赛 清流播出 13:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969727580
@@ -342,28 +224,42 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/968369679
 [失效] 越野系列赛 E-POWER CROSS广州站Day2 解说 14:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969703777
-[失效] BWF 赛德莫迪羽毛球国际赛Day6 1号场地 14:30  (HTTP Error 604: status code 604)
+[失效] BWF 因陀罗/华金争冠 革通PK夏尔马 1号场地 14:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969704821
+[失效] BWF 因陀罗/华金争冠 革通PK夏尔马 1号场地英文视角 14:30  (timed out)
+        http://8.137.121.66:20241/969704854
 [失效] 咪咕3X3篮球联赛 咪咕3x3南京大区赛决赛 清流播出 15:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/968369687
 [失效] 亚洲大学生篮球联赛 早稻田大学VS高丽大学 英文解说 14:45  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969587718
 [失效] 亚洲大学生篮球联赛 早稻田大学VS高丽大学 赛场原声 14:45  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969587731
-[失效] WTA 精彩回顾：诺斯科娃 vs 斯维托丽娜 王东、王蔷、张浩 15:00  (HTTP Error 604: status code 604)
+[失效] 亚洲大学生篮球联赛 早稻田大学VS高丽大学 孔德昕 14:45  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969846833
+[失效] WTA 精彩回顾：诺斯科娃 vs 斯维托丽娜 王东、王蔷、张浩 15:00  (timed out)
         http://8.137.121.66:20241/969609426
 [失效] 琼超 定安VS澄迈 赛场原声 15:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969698091
 [失效] 琼超 文昌VS琼海 赛场原声 15:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969698072
-[失效] 琼超 东方VS三亚 赛场原声 15:30  (HTTP Error 604: status code 604)
+[失效] 琼超 东方VS三亚 赛场原声 15:30  (timed out)
         http://8.137.121.66:20241/969698068
-[失效] 永劫无间世界冠军赛 劫杯小组赛单排A组角逐 清流播出 16:00  (timed out)
+[失效] 永劫无间世界冠军赛 劫杯小组赛单排A组角逐 清流播出 16:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969665823
 [失效] 世界跆拳道大奖赛 世界跆拳道大奖赛总决赛阿斯塔纳站第二日 解说 16:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969783867
+[失效] 国际乒联混合团体世界杯 国乒迎战印度 日本vs罗马尼亚 朱子恒 徐晨皓 马特 18:30  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969849914
+[失效] 国际乒联混合团体世界杯 国乒迎战印度 日本vs罗马尼亚 张靖松 17:30  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969849935
+[失效] 国际乒联混合团体世界杯 国乒迎战印度 日本vs罗马尼亚 李柯鑫 19:30  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969849986
+[失效] 国际乒联混合团体世界杯 国乒迎战印度 日本vs罗马尼亚 热身区 10:00  (timed out)
+        http://8.137.121.66:20241/969849794
 [失效] WTA 精彩回顾：斯维托丽娜 vs 安德列娃 王东、王蔷、张浩 19:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969609450
+[失效] 意甲 乌迪内斯VS佛罗伦萨 刘焕 19:15  (timed out)
+        http://8.137.121.66:20241/969785278
 [失效] CBA经典赛事 中国篮球放映室：中国vs黎巴嫩 庄宁宇 杨鸣 陈正昊 19:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969095044
 [失效] WCBA 广东奥普特VS大连文体旅 赛场原声 19:20  (HTTP Error 604: status code 604)
@@ -378,7 +274,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/969323601
 [失效] 浙BA 永康VS临安 赛场原声 19:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969696114
-[失效] 浙BA 丽水VS临海 赛场原声 19:30  (HTTP Error 604: status code 604)
+[失效] 浙BA 丽水VS临海 赛场原声 19:30  (timed out)
         http://8.137.121.66:20241/969696100
 [失效] 广西超三 “战马杯”第三届广西三人篮球超级联赛总决赛 赛场原声 19:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969786763
@@ -388,54 +284,112 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/969696059
 [失效] 湘超 湘潭队VS娄底队 赛场原声 19:38  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969696029
+[失效] 英超 埃弗顿VS利物浦 英文原声 19:45  (timed out)
+        http://8.137.121.66:20241/969779917
+[失效] 英超 埃弗顿VS利物浦 战术视角 19:50  (timed out)
+        http://8.137.121.66:20241/969789127
 [失效] 西甲 瓦伦西亚VS奥萨苏纳 张天翼 20:45  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969778186
-[失效] 男篮世预赛 卡塔尔VS日本 季孟年 20:50  (timed out)
-        http://8.137.121.66:20241/969760638
-[失效] 国际马联场地障碍世界杯 国际马联场地障碍世界杯西欧联赛 尹少坤 21:45  (HTTP Error 604: status code 604)
+[失效] 西甲 瓦伦西亚VS奥萨苏纳 赛场原声 20:45  (timed out)
+        http://8.137.121.66:20241/969778178
+[失效] 男篮世预赛 卡塔尔VS日本 赛场原声 20:50  (timed out)
+        http://8.137.121.66:20241/969760634
+[失效] 国际马联场地障碍世界杯 国际马联场地障碍世界杯西欧联赛 尹少坤 21:45  (timed out)
         http://8.137.121.66:20241/969802056
+[失效] 意甲 萨索洛VS那不勒斯 涂远 马延峰 21:45  (timed out)
+        http://8.137.121.66:20241/969785334
 [失效] 英超 桑德兰VS托特纳姆热刺 苏东 徐阳 程思钦 21:35  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969778933
-[失效] 英超 桑德兰VS托特纳姆热刺 智能字幕 21:35  (timed out)
+[失效] 英超 桑德兰VS托特纳姆热刺 赛场原声 21:50  (timed out)
+        http://8.137.121.66:20241/969778978
+[失效] 英超 桑德兰VS托特纳姆热刺 智能字幕 21:35  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969779032
 [失效] 英超 富勒姆VS伯恩茅斯 兰子非 21:50  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969779143
 [失效] 英超 富勒姆VS伯恩茅斯 赛场原声 21:50  (timed out)
         http://8.137.121.66:20241/969779127
-[失效] 英超 富勒姆VS伯恩茅斯 英文原声 21:50  (timed out)
-        http://8.137.121.66:20241/969779136
 [失效] 英超 水晶宫VS赫尔城 郭灿亮 21:50  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969780015
+[失效] 英超 水晶宫VS赫尔城 英文原声 21:50  (timed out)
+        http://8.137.121.66:20241/969780045
 [失效] 英超 布莱顿VS纽卡斯尔联 英文原声 21:50  (timed out)
         http://8.137.121.66:20241/969779975
 [失效] 德甲 弗赖堡VSRB莱比锡 鲁靖明 赵鹏 22:15  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969778635
-[失效] 西甲 拉科鲁尼亚VS巴塞罗那 智能字幕 22:45  (timed out)
-        http://8.137.121.66:20241/969778215
-[失效] 男篮世预赛 格鲁吉亚VS葡萄牙 赛场原声 23:20  (timed out)
-        http://8.137.121.66:20241/969760958
-[失效] 兵器科技  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.56:4584
-[失效] 风云音乐  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.64:4648
-[失效] 风云足球  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.57:4592
-[失效] 怀旧剧场  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.61:4624
-[失效] 高尔夫网球  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.58:4600
-[失效] 央视文化精品  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.54:4568
-[失效] 电视指南  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.53:4560
-[失效] 金鹰纪实  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.9:4184
-[失效] 茶频道  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.30:4352
-[失效] 都市剧场  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.74:6464
-[失效] 金色学堂  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.76:6480
-[失效] 卡酷少儿  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.97:6648
+[失效] 西甲 拉科鲁尼亚VS巴塞罗那 赛场原声 23:00  (timed out)
+        http://8.137.121.66:20241/969778223
+[失效] 男篮世预赛 沙特阿拉伯VS韩国 赛场原声 23:50  (timed out)
+        http://8.137.121.66:20241/969760591
+[失效] 法甲 图卢兹VS雷恩 盛斌 00:00  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969777815
+[失效] 法甲 图卢兹VS雷恩 赛场原声 00:00  (timed out)
+        http://8.137.121.66:20241/969777781
+[失效] 英超 阿森纳VS曼城 詹俊 张路 李子琪 23:30  (timed out)
+        http://8.137.121.66:20241/969780264
+[失效] 英超 阿森纳VS曼城 石庆圣 李彦 00:15  (timed out)
+        http://8.137.121.66:20241/969779288
+[失效] 英超 阿森纳VS曼城 智能原声中字 00:15  (timed out)
+        http://8.137.121.66:20241/969782059
+[失效] 英超 阿森纳VS曼城 球星视角 00:20  (timed out)
+        http://8.137.121.66:20241/969789162
+[失效] 德甲 霍芬海姆VS奥格斯堡 赵宇 00:15  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969776932
+[失效] 男篮世预赛 乌克兰VS黑山 赛场原声 00:20  (timed out)
+        http://8.137.121.66:20241/969761015
+[失效] 意甲 罗马VS蒙扎 谭逸雄 00:45  (timed out)
+        http://8.137.121.66:20241/969785789
+[失效] 西甲 塞尔塔VS比利亚雷亚尔 周楚雄 01:15  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969778310
+[失效] 西甲 塞尔塔VS比利亚雷亚尔 赛场原声 01:15  (timed out)
+        http://8.137.121.66:20241/969778283
+[失效] 德甲 多特蒙德VS勒沃库森 沈云怡 鲁靖明 秦游夏 02:15  (timed out)
+        http://8.137.121.66:20241/969778627
+[失效] 德甲 多特蒙德VS勒沃库森 智能解说 02:25  (timed out)
+        http://8.137.121.66:20241/969816473
+[失效] 男篮世预赛 黎巴嫩VS中国 杨健 杨鸣 杨毅 02:30  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969760560
+[失效] 男篮世预赛 黎巴嫩VS中国 赛场原声 02:50  (timed out)
+        http://8.137.121.66:20241/969760400
+[失效] 斯诺克 特鲁姆普VS侯赛因·瓦菲 朱峰立 03:00  (timed out)
+        http://8.137.121.66:20241/969810177
+[失效] 斯诺克 克里斯·韦克林VS乔·奥康纳 AI智慧观赛 03:00  (timed out)
+        http://8.137.121.66:20241/969835741
+[失效] 法甲 里昂VS摩纳哥 鹿中原 03:30  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969777844
+[失效] 法甲 里昂VS摩纳哥 赛场原声 03:30  (timed out)
+        http://8.137.121.66:20241/969777831
+[失效] 西甲 皇家社会VS塞维利亚 智能解说 03:55  (timed out)
+        http://8.137.121.66:20241/969816527
+[失效] NBA 骑士VS热火 姜帆 04:25  (timed out)
+        http://8.137.121.66:20241/969810204
+[失效] NBA 爵士VS太阳 英文原声 05:55  (timed out)
+        http://8.137.121.66:20241/969810107
+[失效] NBA 活塞VS魔术 张泽欣 06:55  (timed out)
+        http://8.137.121.66:20241/969810322
+[失效] NBA 活塞VS魔术 英文原声 06:55  (timed out)
+        http://8.137.121.66:20241/969810288
+[失效] UFC格斗马拉松 解锁播时任务 赢万份会员+限量周边 格斗马拉松 00:00  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969609373
+[失效] 咪咕体育日报 undefined 咪咕体育日报 第257期 08:00  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/968817511
+[失效] NBA 勇士VS快船 王冠证 郭维盛 陈正昊 09:00  (timed out)
+        http://8.137.121.66:20241/969810620
+[失效] NBA 勇士VS快船 英文原声 09:25  (timed out)
+        http://8.137.121.66:20241/969810664
+[失效] NBA 国王VS森林狼 英文原声 09:55  (timed out)
+        http://8.137.121.66:20241/969809772
+[失效] 国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 热身区 09:00  (timed out)
+        http://8.137.121.66:20241/969802669
+[失效] 永劫无间世界冠军赛 劫杯小组赛三排A组 清流播出 16:00  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969665836
+[失效] 国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 3号桌 17:30  (timed out)
+        http://8.137.121.66:20241/969802808
+[失效] 国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 4号桌 17:30  (timed out)
+        http://8.137.121.66:20241/969802836
+[失效] CBA经典赛事 中国篮球放映室：黎巴嫩vs中国 杨健 杨鸣 杨毅 19:30  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969095133
+[失效] 斯诺克 阿里·卡特VS丁俊晖 卢正浩 21:00  (timed out)
+        http://8.137.121.66:20241/969810233
+[失效] 斯诺克 阿里·卡特VS丁俊晖 麦特威 21:00  (timed out)
+        http://8.137.121.66:20241/969810254
 
