@@ -3,365 +3,93 @@ dotv 直播源可用性检测报告
 探测并发 64 | 超时 7s
 注意: HTTP 探测仅验证地址可达, 不代表画面内容一定正常。
 
-===== 央视 ===== 失效 62 条
-[失效] CCTV1  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1695.m3u8
-[失效] CCTV1  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/1/live.m3u8
-[失效] CCTV2  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1696.m3u8
-[失效] CCTV2  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.60:8084
-[失效] CCTV2  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.235:7752
-[失效] CCTV2  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/2/live.m3u8
-[失效] CCTV3  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1697.m3u8
-[失效] CCTV3  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.172:8001
-[失效] CCTV3  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/3/live.m3u8
-[失效] CCTV4  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1698.m3u8
-[失效] CCTV4  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.236:7760
-[失效] CCTV4  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/4/live.m3u8
-[失效] CCTV5  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1699.m3u8
-[失效] CCTV5  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.173:8001
-[失效] CCTV5  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/5/live.m3u8
-[失效] CCTV5+  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1700.m3u8
-[失效] CCTV5+  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.130:8004
-[失效] CCTV5+  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.237:7768
-[失效] CCTV5+  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/6/live.m3u8
-[失效] CCTV6  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1701.m3u8
-[失效] CCTV6  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.174:8001
-[失效] CCTV6  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/7/live.m3u8
-[失效] CCTV7  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1702.m3u8
-[失效] CCTV7  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.61:8104
-[失效] CCTV7  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.239:7784
-[失效] CCTV7  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/8/live.m3u8
-[失效] CCTV8  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1703.m3u8
-[失效] CCTV8  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/9/live.m3u8
-[失效] CCTV9  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1704.m3u8
-[失效] CCTV9  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.62:8112
-[失效] CCTV9  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.240:7792
-[失效] CCTV9  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/10/live.m3u8
-[失效] CCTV10  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1705.m3u8
-[失效] CCTV10  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.63:8116
-[失效] CCTV10  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/11/live.m3u8
-[失效] CCTV11  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1706.m3u8
-[失效] CCTV11  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.152:8120
-[失效] CCTV11  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.206:7502
-[失效] CCTV11  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/12/live.m3u8
-[失效] CCTV12  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1707.m3u8
-[失效] CCTV12  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.64:8124
-[失效] CCTV12  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/13/live.m3u8
-[失效] CCTV13  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1708.m3u8
-[失效] CCTV13  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.124:8128
-[失效] CCTV13  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.35:4392
-[失效] CCTV13  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/14/live.m3u8
-[失效] CCTV14  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.65:8132
-[失效] CCTV14  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.243:7816
-[失效] CCTV14  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/15/live.m3u8
-[失效] CCTV15  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1710.m3u8
-[失效] CCTV15  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.153:8136
-[失效] CCTV15  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.222:7648
-[失效] CCTV15  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/16/live.m3u8
-[失效] CCTV16  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1711.m3u8
-[失效] CCTV16  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.184:8001
-[失效] CCTV16  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/17/live.m3u8
-[失效] CCTV17  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1712.m3u8
-[失效] CCTV17  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.151:8144
-[失效] CCTV17  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.178:7296
-[失效] CCTV4欧洲  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.213:4220
-[失效] CCTV4美洲  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.214:4220
+===== 央视 ===== 失效 18 条
 [失效] CGTN  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/18/live.m3u8
+[失效] CCTV1  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/1/live.m3u8
+[失效] CCTV2  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/2/live.m3u8
+[失效] CCTV3  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/3/live.m3u8
+[失效] CCTV4  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/4/live.m3u8
+[失效] CCTV5  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/5/live.m3u8
+[失效] CCTV5+  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/6/live.m3u8
+[失效] CCTV6  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/7/live.m3u8
+[失效] CCTV7  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/8/live.m3u8
+[失效] CCTV8  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/9/live.m3u8
+[失效] CCTV9  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/10/live.m3u8
+[失效] CCTV10  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/11/live.m3u8
+[失效] CCTV11  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/12/live.m3u8
+[失效] CCTV12  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/13/live.m3u8
+[失效] CCTV13  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/14/live.m3u8
+[失效] CCTV14  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/15/live.m3u8
+[失效] CCTV15  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/16/live.m3u8
+[失效] CCTV16  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/17/live.m3u8
 
-===== 卫视 ===== 失效 78 条
-[失效] 北京卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1713.m3u8
-[失效] 北京卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.241:8000
-[失效] 东方卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1714.m3u8
-[失效] 东方卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.136:8032
+===== 卫视 ===== 失效 16 条
 [失效] 东方卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/29/live.m3u8
-[失效] 浙江卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1715.m3u8
-[失效] 浙江卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.137:8036
-[失效] 浙江卫视  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/32/live.m3u8
-[失效] 江苏卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1716.m3u8
-[失效] 江苏卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.135:8028
 [失效] 江苏卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/31/live.m3u8
-[失效] 湖南卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1717.m3u8
-[失效] 湖南卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.132:8012
-[失效] 湖南卫视  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/30/live.m3u8
-[失效] 广东卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1718.m3u8
-[失效] 广东卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.142:8048
 [失效] 广东卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/34/live.m3u8
-[失效] 深圳卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1719.m3u8
-[失效] 深圳卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.134:8020
-[失效] 深圳卫视  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/37/live.m3u8
-[失效] 天津卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1720.m3u8
-[失效] 天津卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.141:1234
-[失效] 安徽卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1721.m3u8
-[失效] 安徽卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.211:8064
-[失效] 安徽卫视  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.27:4328
-[失效] 安徽卫视  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/40/live.m3u8
-[失效] 山东卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1722.m3u8
-[失效] 山东卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.209:8052
-[失效] 山东卫视  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/35/live.m3u8
-[失效] 辽宁卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1723.m3u8
-[失效] 河北卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1724.m3u8
-[失效] 河北卫视  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.245:7832
 [失效] 河北卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/33/live.m3u8
-[失效] 河南卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1725.m3u8
-[失效] 河南卫视  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.65:4632
-[失效] 江西卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1726.m3u8
-[失效] 江西卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.123:8164
-[失效] 四川卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1727.m3u8
-[失效] 四川卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.29:8288
-[失效] 四川卫视  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.30:6168
-[失效] 重庆卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1728.m3u8
-[失效] 重庆卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.122:8160
-[失效] 重庆卫视  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.31:6176
-[失效] 贵州卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1729.m3u8
-[失效] 贵州卫视  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/39/live.m3u8
-[失效] 湖北卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1730.m3u8
-[失效] 湖北卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.138:8044
 [失效] 湖北卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/36/live.m3u8
-[失效] 广西卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1731.m3u8
-[失效] 广西卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.39:8300
-[失效] 广西卫视  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.70:6432
-[失效] 东南卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1732.m3u8
-[失效] 东南卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.156:8148
+[失效] 吉林卫视  ([Errno 104] Connection reset by peer)
+        http://121.237.245.211:8888/rtp/239.49.1.49:6000
 [失效] 东南卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/20/live.m3u8
-[失效] 海南卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1733.m3u8
-[失效] 海南卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.45:8304
-[失效] 海南卫视  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.49:4504
 [失效] 海南卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/27/live.m3u8
-[失效] 青海卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1734.m3u8
-[失效] 青海卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.44:8184
-[失效] 吉林卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1735.m3u8
-[失效] 吉林卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.240:8172
-[失效] 吉林卫视  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.48:4496
-[失效] 兵团卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.144:4120
-[失效] 内蒙古卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.43:8176
-[失效] 三沙卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.155:4120
-[失效] 厦门卫视  (<urlopen error timed out>)
-        http://113.57.140.161:10081/newlive/live/hls/28/live.m3u8
-[失效] 湖南卫视4K  (HTTP Error 403: Forbidden)
-        http://45.192.97.170:8880/play/20.m3u8
-[失效] 陕西卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.41:8140
-[失效] 黑龙江卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.133:8016
 [失效] 黑龙江卫视  (<urlopen error timed out>)
         http://113.57.140.161:10081/newlive/live/hls/38/live.m3u8
-[失效] 云南卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.26:8108
-[失效] 山西卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.42:8172
-[失效] 山西卫视  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.95:6632
-[失效] 甘肃卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.49:8188
-[失效] 甘肃卫视  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.36:4400
-[失效] 西藏卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.47:8164
-[失效] 山东教育卫视  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.52:4120
+[失效] 湖南卫视  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/30/live.m3u8
+[失效] 浙江卫视  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/32/live.m3u8
+[失效] 深圳卫视  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/37/live.m3u8
+[失效] 贵州卫视  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/39/live.m3u8
+[失效] 安徽卫视  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/40/live.m3u8
+[失效] 山东卫视  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/35/live.m3u8
+[失效] 厦门卫视  (<urlopen error timed out>)
+        http://113.57.140.161:10081/newlive/live/hls/28/live.m3u8
 
-===== 其他 ===== 失效 123 条
-[失效] 黑龙江视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1736.m3u8
-[失效] 快乐垂钓  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.31:4360
-[失效] 斯诺克 罗尼·奥沙利文VS杰克·利索夫斯基 同播1号桌 21:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969547911
-[失效] 斯诺克 尼尔·罗伯逊VS海菲尔德 清流原声 21:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969547911
-[失效] 国际马联场地障碍世界杯 国际马联场地障碍世界杯西欧联赛 尹少坤 21:45  (timed out)
-        http://8.137.121.66:20241/969802056
-[失效] 德甲 弗赖堡VSRB莱比锡 鲁靖明 赵鹏 22:15  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969778635
-[失效] 西甲 拉科鲁尼亚VS巴塞罗那 梁祥宇 李欣 22:45  (timed out)
-        http://8.137.121.66:20241/969778257
-[失效] 男篮世预赛 沙特阿拉伯VS韩国 赛场原声 23:50  (timed out)
-        http://8.137.121.66:20241/969760591
-[失效] 法甲 图卢兹VS雷恩 盛斌 00:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969777815
-[失效] 英超 阿森纳VS曼城 詹俊 张路 李子琪 23:30  (timed out)
-        http://8.137.121.66:20241/969780264
-[失效] 英超 阿森纳VS曼城 石庆圣 李彦 00:15  (timed out)
-        http://8.137.121.66:20241/969779288
-[失效] 英超 阿森纳VS曼城 Xtra 数据视角 00:20  (timed out)
-        http://8.137.121.66:20241/969787946
-[失效] 英超 阿森纳VS曼城 战术视角 00:20  (timed out)
-        http://8.137.121.66:20241/969789150
-[失效] 德甲 霍芬海姆VS奥格斯堡 赵宇 00:15  (timed out)
-        http://8.137.121.66:20241/969776932
-[失效] 男篮世预赛 乌克兰VS黑山 赛场原声 00:20  (timed out)
-        http://8.137.121.66:20241/969761015
-[失效] 意甲 罗马VS蒙扎 谭逸雄 00:45  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969785789
-[失效] 西甲 塞尔塔VS比利亚雷亚尔 周楚雄 01:15  (timed out)
-        http://8.137.121.66:20241/969778310
-[失效] 德甲 多特蒙德VS勒沃库森 沈云怡 鲁靖明 秦游夏 02:15  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969778627
-[失效] 男篮世预赛 黎巴嫩VS中国 杨健 杨鸣 杨毅 02:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969760560
-[失效] 斯诺克 特鲁姆普VS侯赛因·瓦菲 解说：杨江浩 03:00  (timed out)
-        http://8.137.121.66:20241/969810177
-[失效] 斯诺克 特鲁姆普VS侯赛因·瓦菲 同播2号桌 03:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969547949
-[失效] 斯诺克 克里斯·韦克林VS乔·奥康纳 清流原声 03:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969547949
-[失效] 法甲 里昂VS摩纳哥 鹿中原 03:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969777844
-[失效] 法甲 里昂VS摩纳哥 赛场原声 03:30  (timed out)
-        http://8.137.121.66:20241/969777831
-[失效] 杨鸣,杨毅,佳依) 02:30" tvg-logo="https://img.cmvideo.cn/sports/uploadImages/2020/1/10/7f7fd4d8-7213-412b-8a19-02521a6ef852.png" group-title="体育-今天11-30",NBA 骑士VS热火 2026年FIBA亚洲赛区F组小组赛: 黎巴嫩vs中国（咪咕主赛场）(杨健,杨鸣,杨毅,佳依) 02:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969760560
-[失效] NBA 马刺VS凯尔特人 蔡凯臣 季孟年 04:55  (timed out)
-        http://8.137.121.66:20241/969809925
-[失效] NBA 马刺VS凯尔特人 王晓晨 04:55  (timed out)
-        http://8.137.121.66:20241/969810075
+===== 其他 ===== 失效 45 条
 [失效] UFC格斗马拉松 解锁播时任务 赢万份会员+限量周边 格斗马拉松 00:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969788340
-[失效] 咪咕体育日报 undefined 咪咕体育日报 第257期 08:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/968817511
 [失效] 中国体育舞蹈联合会系列赛 全国体育舞蹈锦标赛暨舞蹈强身恰恰恰系列活动 主场馆 08:55  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969785617
 [失效] 中国体育舞蹈联合会系列赛 全国体育舞蹈锦标赛暨舞蹈强身恰恰恰系列活动 副场馆 08:55  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969790273
-[失效] 国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 高文清 10:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969882477
-[失效] 国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 张靖松 10:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969882507
-[失效] 国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 侯英超 11:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969882523
-[失效] 国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 马特 11:30  (HTTP Error 604: status code 604)
+[失效] 国际乒联混合团体世界杯 勒布伦兄弟率队冲胜 松岛早田出战单打 马特 11:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969882566
-[失效] 国际乒联混合团体世界杯 日本PK埃及 勒布伦兄弟率法国出战 2号桌 10:00  (timed out)
-        http://8.137.121.66:20241/969802319
+[失效] 国际乒联混合团体世界杯 勒布伦兄弟率队冲胜 松岛早田出战单打 侯英超 11:30  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969882523
 [失效] 美国网球公开赛 精彩回顾：黄泽林 vs 默勒 赛场原声 12:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969815460
+[失效] CBA经典赛事 中国篮球放映室：黎巴嫩vs中国 杨健 杨鸣 杨毅 12:00  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969892014
 [失效] 美国网球公开赛 精彩回顾：黄泽林 vs 诺伊迈尔 赛场原声 15:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969815495
 [失效] 短道速滑世界巡回赛 短道速滑世界巡回赛 韩国首尔站 1 解说 15:29  (HTTP Error 604: status code 604)
@@ -376,32 +104,28 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/969882665
 [失效] 国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 张靖松 19:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969882682
-[失效] 国际乒联混合团体世界杯 中国vs中国香港 德日强强交锋 3号桌 17:30  (timed out)
-        http://8.137.121.66:20241/969802808
 [失效] CBA经典赛事 中国篮球放映室：黎巴嫩vs中国 杨健 杨鸣 杨毅 19:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969095133
-[失效] CBA经典赛事 中国篮球放映室：黎巴嫩vs中国 赛场原声不播出 19:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969892124
-[失效] 男篮世预赛 芬兰VS爱沙尼亚 赛场原声 00:20  (timed out)
-        http://8.137.121.66:20241/969761146
-[失效] 意甲 莱切VS亚特兰大 乔迁 01:15  (timed out)
+[失效] 斯诺克 吴宜泽VS迈克尔·霍尔特 同播2号桌 21:00  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969547994
+[失效] 斯诺克 阿里·卡特VS丁俊晖 现场原声 21:00  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969547994
+[失效] 意甲 莱切VS亚特兰大 乔迁 01:15  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969785683
-[失效] 意甲 莱切VS亚特兰大 赛场原声 01:15  (timed out)
-        http://8.137.121.66:20241/969785690
-[失效] 男篮世预赛 法国VS瑞典 赛场原声 03:20  (timed out)
-        http://8.137.121.66:20241/969761243
-[失效] 意甲 卡利亚里VSAC米兰 石庆圣 李彦 03:30  (timed out)
+[失效] 斯诺克 巴里·霍金斯VS汤姆·福德 现场原声 03:00  (HTTP Error 604: status code 604)
+        http://8.137.121.66:20241/969548041
+[失效] 意甲 卡利亚里VSAC米兰 石庆圣 李彦 03:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969785632
-[失效] 西甲 西班牙人VS赫塔菲 鹿中原 03:45  (HTTP Error 604: status code 604)
+[失效] 西甲 西班牙人VS赫塔菲 鹿中原 03:45  (timed out)
         http://8.137.121.66:20241/969778418
+[失效] 男篮世预赛 巴西VS墨西哥 赛场原声 07:00  (timed out)
+        http://8.137.121.66:20241/969761627
 [失效] 国际乒联混合团体世界杯 中韩强强对话 中国台北vs俄罗斯 侯英超 徐晨皓 周冠达 11:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969882746
 [失效] 国际乒联混合团体世界杯 中韩强强对话 中国台北vs俄罗斯 高文清 10:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969882757
 [失效] 国际乒联混合团体世界杯 中韩强强对话 中国台北vs俄罗斯 肖扬 11:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969882767
-[失效] 国际乒联混合团体世界杯 中韩强强对话 中国台北vs俄罗斯 2号桌 10:00  (timed out)
-        http://8.137.121.66:20241/969802928
 [失效] 美国网球公开赛 精彩回顾：布云朝克特 vs 野口莉央 赛场原声 12:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969815510
 [失效] 乒乓狂想 《乒乓狂想》第2期 李真 郭健 12:00  (HTTP Error 604: status code 604)
@@ -410,7 +134,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/969095216
 [失效] 美国网球公开赛 精彩回顾：布云朝克特 vs 戈约 赛场原声 15:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969815555
-[失效] 永劫无间世界冠军赛 永劫无间世界冠军赛Day9 清流播出 16:00  (timed out)
+[失效] 永劫无间世界冠军赛 永劫无间世界冠军赛Day9 清流播出 16:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969665849
 [失效] 国际乒联混合团体世界杯 中国对决英国 中国香港争胜 侯英超 徐晨皓 周冠达 18:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969883262
@@ -420,16 +144,10 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/969883277
 [失效] 国际乒联混合团体世界杯 中国对决英国 中国香港争胜 高文清 19:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969883284
-[失效] 国际乒联混合团体世界杯 中国对决英国 中国香港争胜 3号桌 17:30  (timed out)
-        http://8.137.121.66:20241/969803284
-[失效] 亚冠精英 浦项铁人VS上海海港 娄一晨 李彦 邵凌霄 17:30  (timed out)
-        http://8.137.121.66:20241/969778387
 [失效] 亚冠精英 柏太阳神VS河内公安 涂远 17:45  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969778147
-[失效] 亚冠精英 神户胜利船VS纽卡斯尔喷气机足球俱乐部 鲁靖明 17:45  (timed out)
+[失效] 亚冠精英 神户胜利船VS纽卡斯尔喷气机足球俱乐部 鲁靖明 17:45  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969778312
-[失效] 亚冠精英 神户胜利船VS纽卡斯尔喷气机足球俱乐部 赛场原声 17:45  (timed out)
-        http://8.137.121.66:20241/969778272
 [失效] CBA经典赛事 中国篮球放映室：上海vs深圳 杨健 杨鸣 杜锋 19:30  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969095278
 [失效] WCBA 江苏南钢VS武汉盛帆黄鹤 解说 19:20  (HTTP Error 604: status code 604)
@@ -446,92 +164,6 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/969777591
 [失效] 亚冠精英 武里南联VS京都不死鸟 张昊泽 20:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969777927
-[失效] 亚冠精英 北京国安VS拉查武里 苏东 徐阳 郭小仙儿 19:45  (timed out)
-        http://8.137.121.66:20241/969781801
-[失效] 亚冠精英 柔佛新山VS大田韩亚市民 盛斌 20:00  (timed out)
+[失效] 亚冠精英 柔佛新山VS大田韩亚市民 盛斌 20:00  (HTTP Error 604: status code 604)
         http://8.137.121.66:20241/969777820
-[失效] 亚冠精英 柔佛新山VS大田韩亚市民 赛场原声 20:00  (timed out)
-        http://8.137.121.66:20241/969777789
-[失效] 兵器科技  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.56:4584
-[失效] 风云音乐  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.64:4648
-[失效] 风云剧场  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.62:4632
-[失效] 怀旧剧场  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.61:4624
-[失效] 第一剧场  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.63:4640
-[失效] 女性时尚  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.55:4576
-[失效] 世界地理  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.60:4616
-[失效] 央视台球  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.59:4608
-[失效] 高尔夫网球  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.58:4600
-[失效] 央视文化精品  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.54:4568
-[失效] 电视指南  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.53:4560
-[失效] 中国教育1台  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.57:8152
-[失效] 中国教育2台  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.54:4120
-[失效] 中国教育4台  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.56:4120
-[失效] 淘电影  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.250:8001
-[失效] 淘剧场  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.95:8001
-[失效] 淘4K  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.249:8001
-[失效] 金鹰纪实  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.58:8156
-[失效] 金鹰纪实  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.9:4184
-[失效] 纪实科教  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.115:8000
-[失效] 睛彩竞技  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.125:8001
-[失效] 睛彩篮球  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.126:8001
-[失效] 茶频道  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.165:8001
-[失效] 茶频道  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.79.30:4352
-[失效] 都市剧场  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.74:6464
-[失效] 金色学堂  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.76:6480
-[失效] 卡酷少儿  (HTTP Error 503: Client limit reached)
-        http://124.112.240.242:4022/rtp/238.1.78.97:6648
-[失效] 金鹰卡通  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.51:9252
-[失效] 中国交通  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.188:8001
-[失效] 华数星影  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.94:4120
-[失效] 华数动作影院  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.92:4120
-[失效] 华数喜剧影院  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.91:4120
-[失效] 华数家庭影院  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.93:4120
-[失效] 华数经典电影  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.195:9024
-[失效] 华数热播剧场  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.194:9020
-[失效] 华数军旅剧场  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.68:4120
-[失效] 华数城市剧场  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.67:4120
-[失效] 华数武侠剧场  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.90:4120
-[失效] 华数魅力时尚  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.196:9012
-[失效] 华数少儿动画  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.199:9000
-[失效] 华数动画  (HTTP Error 503: Client limit reached)
-        http://221.220.133.111:8012/rtp/239.3.1.80:4120
 
