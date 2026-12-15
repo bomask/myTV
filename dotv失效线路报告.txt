@@ -3,73 +3,115 @@ dotv 直播源可用性检测报告
 探测并发 64 | 超时 7s
 注意: HTTP 探测仅验证地址可达, 不代表画面内容一定正常。
 
-===== 卫视 ===== 失效 59 条
+===== 卫视 ===== 失效 77 条
 [失效] 湖南卫视4K  (HTTP Error 403: Forbidden)
         http://45.192.97.170:8880/play/20.m3u8
+[失效] 东方卫视4K  (<urlopen error timed out>)
+        http://45.192.97.170:8880/play/10115.m3u8
+[失效] 东方卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/651632648
+[失效] 东方卫视  (HTTP Error 503: Client limit reached)
+        http://123.118.61.80:8686/rtp/239.3.1.136:8032
 [失效] 东方卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1714.m3u8
+[失效] 东方卫视  (<urlopen error timed out>)
+        http://45.192.97.170:8880/play/1856.m3u8
+[失效] 江苏卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/623899368
 [失效] 江苏卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.135:8028
-[失效] 江苏卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1716.m3u8
+[失效] 江苏卫视  (timed out)
+        http://175.15.14.142:4022/udp/239.76.251.89:9000
+[失效] 广东卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/608831231
 [失效] 广东卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.142:8048
 [失效] 广东卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1718.m3u8
+[失效] 北京卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/630287636
 [失效] 北京卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.241:8000
-[失效] 北京卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1713.m3u8
+[失效] 辽宁卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/630291707
 [失效] 辽宁卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.210:8056
 [失效] 辽宁卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1723.m3u8
+[失效] 河北卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/962042070
 [失效] 河北卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.148:8072
-[失效] 河北卫视  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1724.m3u8
+[失效] 江西卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/783847495
 [失效] 江西卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.123:8164
 [失效] 江西卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1726.m3u8
-[失效] 河南卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.27:8128
+[失效] 河南卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/790187291
 [失效] 河南卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1725.m3u8
+[失效] 陕西卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/738910838
 [失效] 陕西卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.41:8140
+[失效] 大湾区卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/608917627
+[失效] 湖北卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/947472496
 [失效] 湖北卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.138:8044
 [失效] 湖北卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1730.m3u8
+[失效] 吉林卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/947472500
 [失效] 吉林卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.240:8172
 [失效] 吉林卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1735.m3u8
+[失效] 青海卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/947472506
 [失效] 青海卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.44:8184
 [失效] 青海卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1734.m3u8
+[失效] 东南卫视  (timed out)
+        http://8.137.121.66:20241/849116810
 [失效] 东南卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.156:8148
-[失效] 东南卫视  (HTTP Error 429: Too Many Requests)
+[失效] 东南卫视  (HTTP Error 405: Not Allowed)
         http://45.192.97.170:8880/play/1732.m3u8
+[失效] 海南卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/947472502
 [失效] 海南卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.45:8304
 [失效] 海南卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1733.m3u8
 [失效] 海南卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/1870.m3u8
+[失效] 海峡卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/849119120
+[失效] 中国农林卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/956904896
+[失效] 兵团卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/956923145
 [失效] 兵团卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.144:4120
+[失效] 宁夏卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/738910535
 [失效] 宁夏卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.46:8124
-[失效] 重庆卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.122:8160
+[失效] 重庆卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/738910914
 [失效] 重庆卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1728.m3u8
+[失效] 三沙卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/961023778
 [失效] 三沙卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.155:4120
+[失效] 黑龙江卫视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/738906901
 [失效] 黑龙江卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.133:8016
 [失效] 湖南卫视  (HTTP Error 503: Client limit reached)
@@ -80,16 +122,12 @@ dotv 直播源可用性检测报告
         http://123.118.61.80:8686/rtp/239.3.1.137:8036
 [失效] 浙江卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1715.m3u8
-[失效] 深圳卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.134:8020
 [失效] 深圳卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1719.m3u8
 [失效] 广西卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.39:8300
 [失效] 广西卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1731.m3u8
-[失效] 四川卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.29:8288
 [失效] 四川卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1727.m3u8
 [失效] 贵州卫视  (HTTP Error 503: Client limit reached)
@@ -98,8 +136,6 @@ dotv 直播源可用性检测报告
         http://45.192.97.170:8880/play/1729.m3u8
 [失效] 云南卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.26:8108
-[失效] 天津卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.141:1234
 [失效] 天津卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1720.m3u8
 [失效] 安徽卫视  (HTTP Error 503: Client limit reached)
@@ -123,23 +159,77 @@ dotv 直播源可用性检测报告
 [失效] 山东教育卫视  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.52:4120
 
-===== 央视 ===== 失效 35 条
+===== 央视 ===== 失效 61 条
+[失效] CCTV1综合  (Remote end closed connection without response)
+        http://8.137.121.66:20241/608807420
+[失效] CCTV2财经  (Remote end closed connection without response)
+        http://8.137.121.66:20241/631780532
+[失效] CCTV3综艺  (Remote end closed connection without response)
+        http://8.137.121.66:20241/624878271
+[失效] CCTV4中文国际  (Remote end closed connection without response)
+        http://8.137.121.66:20241/631780421
+[失效] CCTV5体育  (Remote end closed connection without response)
+        http://8.137.121.66:20241/641886683
+[失效] CCTV5+体育赛事  (timed out)
+        http://8.137.121.66:20241/641886773
+[失效] CCTV6电影  (Remote end closed connection without response)
+        http://8.137.121.66:20241/624878396
+[失效] CCTV7国防军事  (Remote end closed connection without response)
+        http://8.137.121.66:20241/673168121
+[失效] CCTV8电视剧  (Remote end closed connection without response)
+        http://8.137.121.66:20241/624878356
+[失效] CCTV9纪录  (Remote end closed connection without response)
+        http://8.137.121.66:20241/673168140
+[失效] CCTV10科教  (Remote end closed connection without response)
+        http://8.137.121.66:20241/624878405
+[失效] CCTV11戏曲  (Remote end closed connection without response)
+        http://8.137.121.66:20241/667987558
+[失效] CCTV12社会与法  (Remote end closed connection without response)
+        http://8.137.121.66:20241/673168185
+[失效] CCTV13新闻  (timed out)
+        http://8.137.121.66:20241/608807423
+[失效] CCTV14少儿  (Remote end closed connection without response)
+        http://8.137.121.66:20241/624878440
+[失效] CCTV15音乐  (Remote end closed connection without response)
+        http://8.137.121.66:20241/673168223
+[失效] CCTV17农业农村  (Remote end closed connection without response)
+        http://8.137.121.66:20241/673168256
+[失效] CCTV4欧洲  (Remote end closed connection without response)
+        http://8.137.121.66:20241/608807419
+[失效] CCTV4欧洲  (HTTP Error 503: Client limit reached)
+        http://123.118.61.80:8686/rtp/239.3.1.213:4220
+[失效] CCTV4美洲  (Remote end closed connection without response)
+        http://8.137.121.66:20241/608807416
+[失效] CCTV4美洲  (HTTP Error 503: Client limit reached)
+        http://123.118.61.80:8686/rtp/239.3.1.214:4220
+[失效] CGTN外语纪录  (Remote end closed connection without response)
+        http://8.137.121.66:20241/609006487
+[失效] CGTN阿拉伯语  (Remote end closed connection without response)
+        http://8.137.121.66:20241/609154345
+[失效] CGTN西班牙语  (Remote end closed connection without response)
+        http://8.137.121.66:20241/609006450
+[失效] CGTN法语  (timed out)
+        http://8.137.121.66:20241/609006476
+[失效] CGTN俄语  (Remote end closed connection without response)
+        http://8.137.121.66:20241/609006446
 [失效] CGTN俄语  (timed out)
         http://45.192.97.170:8880/play/1851.m3u8
+[失效] CGTN  (Remote end closed connection without response)
+        http://8.137.121.66:20241/609017205
 [失效] CCTV1  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.129:8008
 [失效] CCTV1  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1695.m3u8
+[失效] CCTV2  (HTTP Error 503: Client limit reached)
+        http://123.118.61.80:8686/rtp/239.3.1.60:8084
 [失效] CCTV2  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1696.m3u8
-[失效] CCTV3  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.172:8001
 [失效] CCTV3  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1697.m3u8
+[失效] CCTV4  (HTTP Error 503: Client limit reached)
+        http://123.118.61.80:8686/rtp/239.3.1.105:8092
 [失效] CCTV4  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1698.m3u8
-[失效] CCTV5  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.173:8001
 [失效] CCTV5  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1699.m3u8
 [失效] CCTV5+  (HTTP Error 503: Client limit reached)
@@ -152,8 +242,6 @@ dotv 直播源可用性检测报告
         http://45.192.97.170:8880/play/1701.m3u8
 [失效] CCTV7  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.61:8104
-[失效] CCTV7  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1702.m3u8
 [失效] CCTV8  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.175:8001
 [失效] CCTV8  (HTTP Error 429: Too Many Requests)
@@ -176,7 +264,7 @@ dotv 直播源可用性检测报告
         http://45.192.97.170:8880/play/1707.m3u8
 [失效] CCTV13  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.124:8128
-[失效] CCTV13  (timed out)
+[失效] CCTV13  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1708.m3u8
 [失效] CCTV14  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.65:8132
@@ -188,180 +276,746 @@ dotv 直播源可用性检测报告
         http://45.192.97.170:8880/play/1710.m3u8
 [失效] CCTV16  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.184:8001
-[失效] CCTV16  (HTTP Error 429: Too Many Requests)
+[失效] CCTV16  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/1711.m3u8
 [失效] CCTV17  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.151:8144
 [失效] CCTV17  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1712.m3u8
 
-===== 其他 ===== 失效 99 条
+===== 其他 ===== 失效 383 条
+[失效] 老故事  (Remote end closed connection without response)
+        http://8.137.121.66:20241/884121956
+[失效] 发现之旅  (Remote end closed connection without response)
+        http://8.137.121.66:20241/624878970
+[失效] 上视新闻综合  (Remote end closed connection without response)
+        http://8.137.121.66:20241/651632657
+[失效] 上视东方影视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/617290047
+[失效] 上海第一财经  (Remote end closed connection without response)
+        http://8.137.121.66:20241/608780988
+[失效] 南京新闻综合频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/838109047
+[失效] 南京教科频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/838153729
+[失效] 南京十八频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/838151753
+[失效] 体育休闲频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/626064707
+[失效] 江苏城市频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/626064714
+[失效] 江苏国际  (Remote end closed connection without response)
+        http://8.137.121.66:20241/626064674
+[失效] 江苏教育  (Remote end closed connection without response)
+        http://8.137.121.66:20241/628008321
+[失效] 江苏影视频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/626064697
+[失效] 江苏综艺频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/626065193
+[失效] 公共新闻频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/626064693
+[失效] 盐城新闻综合  (Remote end closed connection without response)
+        http://8.137.121.66:20241/639731825
+[失效] 淮安新闻综合  (Remote end closed connection without response)
+        http://8.137.121.66:20241/639731826
+[失效] 泰州新闻综合  (Remote end closed connection without response)
+        http://8.137.121.66:20241/639731818
+[失效] 连云港新闻综合  (Remote end closed connection without response)
+        http://8.137.121.66:20241/639731715
+[失效] 宿迁新闻综合  (timed out)
+        http://8.137.121.66:20241/639731832
+[失效] 徐州新闻综合  (Remote end closed connection without response)
+        http://8.137.121.66:20241/639731747
+[失效] 优漫卡通频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/626064703
+[失效] 南通新闻综合  (Remote end closed connection without response)
+        http://8.137.121.66:20241/955227985
+[失效] 宜兴新闻综合  (Remote end closed connection without response)
+        http://8.137.121.66:20241/955227996
+[失效] 溧水新闻综合  (Remote end closed connection without response)
+        http://8.137.121.66:20241/639737327
+[失效] 陕西银龄频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/956909362
+[失效] 陕西都市青春频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/956909358
+[失效] 陕西秦腔频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/956909303
+[失效] 陕西新闻资讯频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/956909289
+[失效] 财富天下  (Remote end closed connection without response)
+        http://8.137.121.66:20241/956923159
+[失效] 镇江新闻综合  (Remote end closed connection without response)
+        http://8.137.121.66:20241/639731783
+[失效] 海南广播电视总台新闻频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/962067517
+[失效] 海南广播电视总台自贸频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/962045226
+[失效] 海南广播电视总台社会与法频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/962045223
+[失效] 海南广播电视总台文旅频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/962067526
+[失效] 海南广播电视总台少儿频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/962067523
+[失效] 广东珠江频道  (timed out)
+        http://8.137.121.66:20241/639731952
+[失效] 吉林生活频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/968553133
+[失效] 吉林综艺文化频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/968553163
+[失效] 吉林乡村频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/968553176
+[失效] 吉林影视频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/968553184
+[失效] 吉林都市频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/968553190
+[失效] 赛事最经典  (Remote end closed connection without response)
+        http://8.137.121.66:20241/646596895
+[失效] 体坛名栏汇  (Remote end closed connection without response)
+        http://8.137.121.66:20241/629943305
+[失效] 四海钓鱼  (Remote end closed connection without response)
+        http://8.137.121.66:20241/637444975
+[失效] 陕西体育休闲频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/956909356
+[失效] 24小时城市联赛轮播台  (Remote end closed connection without response)
+        http://8.137.121.66:20241/915512915
+[失效] 武术世界  (Remote end closed connection without response)
+        http://8.137.121.66:20241/958475359
+[失效] 快乐垂钓  (Remote end closed connection without response)
+        http://8.137.121.66:20241/961930263
 [失效] 快乐垂钓  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.164:8001
+[失效] 建党105周年巡礼  (Remote end closed connection without response)
+        http://8.137.121.66:20241/713600957
+[失效] 经典香港电影  (Remote end closed connection without response)
+        http://8.137.121.66:20241/625703337
+[失效] 新片放映厅  (Remote end closed connection without response)
+        http://8.137.121.66:20241/619495952
+[失效] CHC影迷电影  (Remote end closed connection without response)
+        http://8.137.121.66:20241/952383261
+[失效] CHC动作电影  (Remote end closed connection without response)
+        http://8.137.121.66:20241/644368714
+[失效] CHC家庭影院  (Remote end closed connection without response)
+        http://8.137.121.66:20241/644368373
+[失效] 和美乡途轮播台  (Remote end closed connection without response)
+        http://8.137.121.66:20241/713591450
+[失效] 南方影视  (Remote end closed connection without response)
+        http://8.137.121.66:20241/614961829
+[失效] CETV1  (Remote end closed connection without response)
+        http://8.137.121.66:20241/923287154
+[失效] CETV2  (Remote end closed connection without response)
+        http://8.137.121.66:20241/923287211
+[失效] CETV4  (Remote end closed connection without response)
+        http://8.137.121.66:20241/923287339
+[失效] 山东教育  (Remote end closed connection without response)
+        http://8.137.121.66:20241/609154353
+[失效] 书画频道  (timed out)
+        http://8.137.121.66:20241/968663920
+[失效] 熊猫频道01高清  (Remote end closed connection without response)
+        http://8.137.121.66:20241/609158151
+[失效] 熊猫频道1  (Remote end closed connection without response)
+        http://8.137.121.66:20241/608933610
+[失效] 熊猫频道2  (Remote end closed connection without response)
+        http://8.137.121.66:20241/608933640
+[失效] 熊猫频道3  (Remote end closed connection without response)
+        http://8.137.121.66:20241/608934619
+[失效] 熊猫频道4  (Remote end closed connection without response)
+        http://8.137.121.66:20241/608934721
+[失效] 熊猫频道5  (Remote end closed connection without response)
+        http://8.137.121.66:20241/608935104
+[失效] 熊猫频道6  (Remote end closed connection without response)
+        http://8.137.121.66:20241/608935797
+[失效] 熊猫频道7  (Remote end closed connection without response)
+        http://8.137.121.66:20241/609169286
+[失效] 熊猫频道8  (Remote end closed connection without response)
+        http://8.137.121.66:20241/609169287
+[失效] 熊猫频道9  (Remote end closed connection without response)
+        http://8.137.121.66:20241/609169226
+[失效] 熊猫频道10  (Remote end closed connection without response)
+        http://8.137.121.66:20241/609169285
+[失效] 最强综艺趴  (Remote end closed connection without response)
+        http://8.137.121.66:20241/629942228
+[失效] 嘉佳卡通  (Remote end closed connection without response)
+        http://8.137.121.66:20241/614952364
 [失效] 嘉佳卡通  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.147:9268
-[失效] U17世界杯 西班牙U17VS意大利U17 全场回放（官方解说） 00:00  (HTTP Error 604: status code 604)
+[失效] 经典动画大集合  (Remote end closed connection without response)
+        http://8.137.121.66:20241/629942219
+[失效] 新动力量创一流  (Remote end closed connection without response)
+        http://8.137.121.66:20241/713589837
+[失效] 中华特产  (Remote end closed connection without response)
+        http://8.137.121.66:20241/959986618
+[失效] 环球旅游  (Remote end closed connection without response)
+        http://8.137.121.66:20241/958475356
+[失效] 梨园频道  (Remote end closed connection without response)
+        http://8.137.121.66:20241/961930369
+[失效] U17世界杯 西班牙U17VS意大利U17 全场回放（官方解说） 00:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970368208
-[失效] 斯诺克 吴宜泽VS刘宏宇 周跃龙逆转晋级 秦正 22:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/970315698
-[失效] 斯诺克 吴宜泽VS刘宏宇 周跃龙逆转晋级 麦特威 22:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/970315713
-[失效] 斯诺克 吴宜泽VS刘宏宇 周跃龙逆转晋级 3号桌 21:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/970315627
-[失效] 斯诺克 吴宜泽VS刘宏宇 周跃龙逆转晋级 4号桌 21:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/970315633
-[失效] 意甲 亚特兰大VS热那亚 乔迁 01:15  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/970261569
-[失效] 斯诺克 雷佩凡vs高阳 艾伦、老马出战 3号桌 03:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/970315799
-[失效] 斯诺克 雷佩凡vs高阳 艾伦、老马出战 4号桌 03:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/970315827
-[失效] 意甲 尤文图斯VS蒙扎 孙雨轩 刘腾 03:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/970261618
-[失效] 西甲 西班牙人VS塞尔塔 周楚雄 03:45  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/970257165
-[失效] 速度滑冰世界杯 日本带广站 2 解说 07:30  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/970413092
-[失效] 咪咕体育日报 undefined 咪咕体育日报 第272期 08:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/969918498
-[失效] 世界跆拳道团体世界杯 世界跆拳道团体世界杯锦标赛决赛 官方解说 10:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/970231096
-[失效] 世界跆拳道团体世界杯 世界跆拳道团体世界杯锦标赛决赛 清流 10:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/970231136
-[失效] 美国网球公开赛 精彩回顾：谢尔顿 vs 阿尔卡拉斯 谢尔顿 vs 阿尔卡拉斯 12:00  (HTTP Error 604: status code 604)
+[失效] 法甲 雷恩VS摩纳哥 全场回放（鹿中原） 00:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970388701
+[失效] 英超 考文垂VS阿斯顿维拉 全场回放（刘焕） 00:15  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970388891
+[失效] 德甲 霍芬海姆VS拜仁慕尼黑 全场回放（胡小凡、张力） 00:15  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970388298
+[失效] 意甲 帕尔马VS佛罗伦萨 全场回放（乔迁） 00:45  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970392040
+[失效] 西甲 皇家社会VS赫塔菲 全场回放（林梦鸽、贺宇） 01:15  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970390259
+[失效] 西甲 皇家社会VS赫塔菲 全场回放（AI智慧观赛） 01:15  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970390218
+[失效] 德甲 云达不莱梅VS勒沃库森 全场回放（李霄） 02:15  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970393227
+[失效] 德甲 云达不莱梅VS勒沃库森 全场回放（AI智慧观赛） 02:15  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970391647
+[失效] 英超 水晶宫VS曼联 全场回放（鲁靖明、刘越、邵凌霄） 02:45  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970394195
+[失效] 英超 水晶宫VS曼联 全场回放（江忠德） 02:45  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970393528
+[失效] 英超 水晶宫VS曼联 全场回放（AI智慧观赛） 02:45  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970393182
+[失效] 英超 水晶宫VS曼联 全场回放（英文原声） 02:45  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970400633
+[失效] 法甲 里昂VS马赛 全场回放（盛斌） 03:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970393986
+[失效] 法甲 里昂VS马赛 全场回放（AI智慧观赛） 03:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970393949
+[失效] 意甲 那不勒斯VSAC米兰 全场回放（涂远、李彦） 03:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970394256
+[失效] 意甲 那不勒斯VSAC米兰 全场回放（AI智慧观赛） 03:30  (timed out)
+        http://8.137.121.66:20241/970394529
+[失效] NBA 篮网VS凯尔特人 全场回放（李嘉伟） 03:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970395083
+[失效] NBA 篮网VS凯尔特人 全场回放（英文原声） 03:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970395240
+[失效] NBA 雷霆VS猛龙 全场回放（张泽欣） 04:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970398811
+[失效] NBA 雷霆VS猛龙 全场回放（英文原声） 04:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970398510
+[失效] NBA 步行者VS活塞 全场回放（王琰博） 05:55  (timed out)
+        http://8.137.121.66:20241/970398804
+[失效] NBA 步行者VS活塞 全场回放（英文原声） 05:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970398888
+[失效] NBA 公牛VS火箭 全场回放（李天宇、于德豪、陈正昊、刘潇涵） 06:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970400265
+[失效] NBA 公牛VS火箭 全场回放（周鹏） 06:55  (timed out)
+        http://8.137.121.66:20241/970400262
+[失效] NBA 公牛VS火箭 全场回放（英文原声） 06:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970400180
+[失效] NBA 马刺VS快船 全场回放（孙博、丁彦雨航、王润陶、裴优） 07:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970404350
+[失效] NBA 马刺VS快船 全场回放（王晓晨） 07:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970403936
+[失效] NBA 马刺VS快船 全场回放（英文原声） 07:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970404176
+[失效] NBA 国王VS鹈鹕 全场回放（宋俊潼） 09:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970406788
+[失效] NBA 国王VS鹈鹕 全场回放（英文原声） 09:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970406603
+[失效] 美国网球公开赛 精彩回顾：萨巴伦卡 vs 诺斯科娃 【回放】萨巴伦卡2-1诺斯科娃 12:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/967440628
+[失效] 中国围棋甲级联赛 2026中国围棋甲级联赛总决赛第三轮 2026中国围棋甲级联赛总决赛第三轮全场回放（官方解说） 14:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970415219
+[失效] Jr. NBA 广东四强赛-珊蒂泉外国语vs大沥高中 全场回放 16:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970416559
+[失效] 美国网球公开赛 精彩回顾：佩古拉 vs 纳瓦罗 【回放】佩古拉2-1纳瓦罗（单文强） 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/967446274
+[失效] NBA经典赛事 NBA精彩重播：火箭vs公牛 全场回放（李天宇、于德豪、陈正昊、刘潇涵） 18:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970400265
+[失效] 斯诺克 韦克林4-1取胜 斯佳辉晋级 【回放】斯佳辉4 :1安东尼·麦克吉尔（乔迁） 18:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970417042
+[失效] 斯诺克 韦克林4-1取胜 斯佳辉晋级 【回放】克里斯·韦克林4-1查察鹏·纳萨（智慧观赛） 18:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970419569
+[失效] 斯诺克 韦克林4-1取胜 斯佳辉晋级 【回放】斯佳辉4:1安东尼·麦克吉尔（赛场原声） 18:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970419214
+[失效] 斯诺克 韦克林4-1取胜 斯佳辉晋级 【回放】克里斯·韦克林4-1查察鹏·纳萨（赛场原声） 18:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970418311
+[失效] WTT 周冠达、侯英超、程靖淇复盘总决赛 全场回放（周冠达、侯英超、程靖淇） 18:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970418388
+[失效] 浙BA 丽水80-96富阳 2026浙江省城市篮球联赛1/8决赛第2轮全场回放：丽水VS富阳（赛场原声） 19:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970423180
+[失效] 浙BA 江山75-94温州 2026浙江省城市篮球联赛1/8决赛第2轮全场回放：江山VS温州（赛场原声） 19:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970421863
+[失效] 浙BA 诸暨76-79瑞安 2026浙江省城市篮球联赛1/8决赛第2轮全场回放：诸暨VS瑞安（赛场原声） 19:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970422101
+[失效] CBA 广东东阳光VS四川锦城 全场回放（庄宁宇、于德豪、郭维盛、王羽希） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970419947
+[失效] CBA 广东东阳光VS四川锦城 全场回放（莫俊祺） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970419967
+[失效] CBA 广东东阳光VS四川锦城 全场回放（字诚） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970420033
+[失效] CBA 广东东阳光VS四川锦城 全场回放（赛场原声） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970420017
+[失效] CBA 广州智都集团VS北京控股 全场回放（王冠证） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970420492
+[失效] CBA 广州智都集团VS北京控股 全场回放（张泽欣） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970420445
+[失效] CBA 广州智都集团VS北京控股 全场回放（周赫） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970420467
+[失效] CBA 广州智都集团VS北京控股 全场回放（赛场原声） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970420575
+[失效] CBA 长白山恩都里VS浙江浙商证券 全场回放（徐秦威） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970419709
+[失效] CBA 长白山恩都里VS浙江浙商证券 全场回放（陈涛） 19:25  (timed out)
+        http://8.137.121.66:20241/970420531
+[失效] CBA 长白山恩都里VS浙江浙商证券 全场回放（赛场原声） 19:25  (timed out)
+        http://8.137.121.66:20241/970420514
+[失效] CBA 辽宁本钢VS天津先行者 全场回放（姜帆、刘铁、佳依） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970420064
+[失效] CBA 辽宁本钢VS天津先行者 全场回放（哈秋） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970419861
+[失效] CBA 辽宁本钢VS天津先行者 全场回放（孙锐） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970419935
+[失效] CBA 辽宁本钢VS天津先行者 全场回放（赛场原声） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970421165
+[失效] CBA 北京首钢VS福建晋江文旅 全场回放（石楷文、霍楠） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970420050
+[失效] CBA 北京首钢VS福建晋江文旅 全场回放（贾磊） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970419916
+[失效] CBA 北京首钢VS福建晋江文旅 全场回放（刘时） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970419933
+[失效] CBA 北京首钢VS福建晋江文旅 全场回放（赛场原声） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970420643
+[失效] CBA 江苏肯帝亚VS浙江稠州金租 全场回放（吴博文） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970420095
+[失效] CBA 江苏肯帝亚VS浙江稠州金租 全场回放（洪超） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970420179
+[失效] CBA 江苏肯帝亚VS浙江稠州金租 全场回放（金哲豪） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970420293
+[失效] CBA 江苏肯帝亚VS浙江稠州金租 全场回放（赛场原声） 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970420307
+[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】吴宜泽4-3刘宏宇（秦正） 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970423638
+[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】吴宜泽4-3刘宏宇（麦特威） 21:00  (timed out)
+        http://8.137.121.66:20241/970423645
+[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】肖国栋1-4江俊（柏林） 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970421153
+[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】周跃龙4-3迪伦·埃莫里（小罗） 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970422041
+[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】肖国栋1:4江俊（赛场原声） 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970423111
+[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】周跃龙4-3迪伦·埃莫里（赛场原声） 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970423541
+[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】吴宜泽4-3刘宏宇（赛场原声） 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970423730
+[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】马克·塞尔比4-2马特乌斯·巴拉诺夫斯基（赛场原声） 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970422123
+[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】汤姆·福德4-3卢卡·布雷切尔（赛场原声） 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970421951
+[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】巴里·霍金斯4-0利亚姆·普伦（赛场原声） 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970423440
+[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】塔猜亚·乌努1-4本·沃拉斯顿（赛场原声） 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970423663
+[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】杰克·琼斯4-3马修·史蒂文斯（赛场原声） 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970423788
+[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【全场回放】2026斯诺克苏格兰公开赛第一轮day1晚场（智慧观赛） 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970425181
+[失效] 意甲 亚特兰大VS热那亚 全场回放（乔迁） 01:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970423779
+[失效] 意甲 亚特兰大VS热那亚 全场回放（AI智慧观赛） 01:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970423782
+[失效] 意甲 亚特兰大VS热那亚 全场回放（智能解说） 01:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970423794
+[失效] 斯诺克 雷佩凡4-3高阳 姚朋成止步首轮 【回放】尼尔·罗伯逊4-2姚朋成（陶哲铭） 03:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970426204
+[失效] 斯诺克 雷佩凡4-3高阳 姚朋成止步首轮 【回放】马克·艾伦4-0马丁·奥德奈尔（赛场原声） 03:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970425664
+[失效] 斯诺克 雷佩凡4-3高阳 姚朋成止步首轮 【回放】侯赛因·瓦菲4-0斯坦·穆迪（赛场原声） 03:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970425539
+[失效] 斯诺克 雷佩凡4-3高阳 姚朋成止步首轮 【回放】雷佩凡4-3高阳（赛场原声） 03:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970427737
+[失效] 斯诺克 雷佩凡4-3高阳 姚朋成止步首轮 【回放】马克·威廉姆斯4-0斯科特·唐纳森（赛场原声） 03:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970428073
+[失效] 斯诺克 雷佩凡4-3高阳 姚朋成止步首轮 【回放】斯图尔特·宾汉姆2-4奥利弗·莱恩斯（赛场原声） 03:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970428197
+[失效] 斯诺克 雷佩凡4-3高阳 姚朋成止步首轮 【回放】尼尔·罗伯逊4-2姚朋成（赛场原声） 03:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429070
+[失效] 斯诺克 雷佩凡4-3高阳 姚朋成止步首轮 2026斯诺克苏格兰公开赛第一轮day1凌晨场全场回放（AI智慧观赛） 03:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970434013
+[失效] 意甲 尤文图斯VS蒙扎 全场回放（孙雨轩、刘腾） 03:40  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970428099
+[失效] 意甲 尤文图斯VS蒙扎 全场回放（AI智慧观赛） 03:40  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970427970
+[失效] 意甲 尤文图斯VS蒙扎 全场回放（智能解说） 03:40  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970428035
+[失效] 英超 赫尔城VS托特纳姆热刺 全场回放（苏东、徐阳、程思钦） 03:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970427456
+[失效] 英超 赫尔城VS托特纳姆热刺 全场回放（AI智慧观赛） 03:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970427665
+[失效] 英超 赫尔城VS托特纳姆热刺 全场回放（智能解说） 03:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970427591
+[失效] 西甲 西班牙人VS塞尔塔 全场回放（周楚雄） 03:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970427643
+[失效] 西甲 西班牙人VS塞尔塔 全场回放（AI智慧观赛） 03:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970427640
+[失效] 西甲 西班牙人VS塞尔塔 全场回放（智能解说） 03:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970427654
+[失效] NBA 魔术VS76人 全场回放（杨健、巩晓彬、曾令旭、佳依） 07:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970433099
+[失效] NBA 魔术VS76人 全场回放（莫俊祺） 07:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970432411
+[失效] NBA 魔术VS76人 全场回放（洪荒） 07:55  (timed out)
+        http://8.137.121.66:20241/970432466
+[失效] NBA 魔术VS76人 全场回放（英文原声） 07:55  (timed out)
+        http://8.137.121.66:20241/970433424
+[失效] NBA 活塞VS篮网 全场回放（罗森） 07:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970433148
+[失效] NBA 活塞VS篮网 全场回放（英文原声） 07:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970433024
+[失效] NBA 黄蜂VS猛龙 全场回放（贾磊） 07:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970432994
+[失效] NBA 黄蜂VS猛龙 全场回放（英文原声） 07:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970433102
+[失效] NBA 凯尔特人VS奇才 全场回放（蔡凯臣） 08:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970433711
+[失效] NBA 凯尔特人VS奇才 全场回放（英文原声） 08:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970433620
+[失效] NBA 独行侠VS雄鹿 全场回放（刘圳展） 08:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970434508
+[失效] NBA 独行侠VS雄鹿 全场回放（英文原声） 08:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970434653
+[失效] NBA 灰熊VS勇士 全场回放（邵化谦、闫宇峰、季孟年、拜月宁） 08:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970435042
+[失效] NBA 灰熊VS勇士 全场回放（董倡硕） 08:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970435031
+[失效] NBA 灰熊VS勇士 全场回放（英文原声） 08:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970435129
+[失效] NBA 公牛VS热火 全场回放（吴博文） 08:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970434817
+[失效] NBA 公牛VS热火 全场回放（英文原声） 08:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970434842
+[失效] NBA 火箭VS尼克斯 全场回放（连睿、马健、周鹏、裴优） 09:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970436158
+[失效] NBA 火箭VS尼克斯 全场回放（英文原声） 09:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970436068
+[失效] NBA 太阳VS老鹰 全场回放（刘芳宇） 09:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970436324
+[失效] NBA 太阳VS老鹰 全场回放（英文原声） 09:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970436366
+[失效] NBA 湖人VS鹈鹕 李天宇 徐咏 陈正昊 10:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970288239
+[失效] NBA 湖人VS鹈鹕 英文原声 10:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970288295
+[失效] 美国网球公开赛 精彩回顾：谢尔顿 vs 阿尔卡拉斯 谢尔顿 vs 阿尔卡拉斯 12:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970292346
-[失效] 美国网球公开赛 精彩回顾：谢尔顿 vs 阿尔卡拉斯 赛场原声 12:00  (HTTP Error 604: status code 604)
+[失效] 美国网球公开赛 精彩回顾：谢尔顿 vs 阿尔卡拉斯 赛场原声 12:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970292367
-[失效] Jr. NBA 广东四强赛-东莞光明vs广东实验 解说 16:30  (HTTP Error 604: status code 604)
+[失效] 世界跆拳道团体世界杯 世界跆拳道团体世界杯锦标赛决赛 官方解说 10:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970231096
+[失效] 世界跆拳道团体世界杯 世界跆拳道团体世界杯锦标赛决赛 清流 10:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970231136
+[失效] Jr. NBA 广东四强赛-东莞光明vs广东实验 解说 16:30  (Remote end closed connection without response)
         http://8.137.121.66:20241/970202086
-[失效] 东亚超级联赛 高阳索诺天枪VS台钢猎鹰 英文解说 17:50  (HTTP Error 604: status code 604)
+[失效] 东亚超级联赛 高阳索诺天枪VS台钢猎鹰 英文解说 17:50  (Remote end closed connection without response)
         http://8.137.121.66:20241/968075407
-[失效] 东亚超级联赛 高阳索诺天枪VS台钢猎鹰 赛场原声 17:50  (HTTP Error 604: status code 604)
+[失效] 东亚超级联赛 高阳索诺天枪VS台钢猎鹰 赛场原声 17:50  (Remote end closed connection without response)
         http://8.137.121.66:20241/968075470
-[失效] 美国网球公开赛 精彩回顾：郑钦文 vs 莱巴金娜 郑钦文 vs 莱巴金娜 18:00  (HTTP Error 604: status code 604)
+[失效] 东亚超级联赛 高阳索诺天枪VS台钢猎鹰 邢晨 17:50  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970431367
+[失效] 美国网球公开赛 精彩回顾：郑钦文 vs 莱巴金娜 郑钦文 vs 莱巴金娜 18:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970292400
-[失效] 美国网球公开赛 精彩回顾：郑钦文 vs 莱巴金娜 赛场原声 18:00  (HTTP Error 604: status code 604)
+[失效] 美国网球公开赛 精彩回顾：郑钦文 vs 莱巴金娜 赛场原声 18:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970292436
-[失效] 斯诺克 常冰玉出战 2号桌 18:00  (HTTP Error 604: status code 604)
+[失效] 斯诺克 常冰玉、加里·威尔逊出战 解说：乔迁 18:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315914
+[失效] 斯诺克 常冰玉、加里·威尔逊出战 1号桌 18:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315868
+[失效] 斯诺克 常冰玉、加里·威尔逊出战 2号桌 18:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970315879
-[失效] 乒乓狂想 透过积分看乒坛！畅聊新旧两套世界排名 刘国正 侯英超 程靖淇 周冠达 18:00  (HTTP Error 604: status code 604)
+[失效] 斯诺克 常冰玉、加里·威尔逊出战 AI智慧观赛 18:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315896
+[失效] 乒乓狂想 透过积分看乒坛！畅聊新旧两套世界排名 刘国正 侯英超 程靖淇 周冠达 18:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970277415
-[失效] 速度滑冰世界杯 荷兰海伦芬站 25分钟版 解说 19:00  (HTTP Error 604: status code 604)
+[失效] 速度滑冰世界杯 荷兰海伦芬站 25分钟版 解说 19:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970413217
-[失效] WCBA 合肥文旅VS上海浦发银行 解说 19:20  (HTTP Error 604: status code 604)
+[失效] WCBA 合肥文旅VS上海浦发银行 解说 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970205924
-[失效] WCBA 合肥文旅VS上海浦发银行 赛场原声 19:20  (HTTP Error 604: status code 604)
+[失效] WCBA 合肥文旅VS上海浦发银行 赛场原声 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970205949
-[失效] WCBA 晋江众腾VS北京首钢 赛场原声 19:20  (HTTP Error 604: status code 604)
+[失效] WCBA 晋江众腾VS北京首钢 赛场原声 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970206003
-[失效] WCBA 陕西榆林天泽VS浙江稠州银行 赛场原声 19:20  (HTTP Error 604: status code 604)
+[失效] WCBA 陕西榆林天泽VS浙江稠州银行 赛场原声 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970205986
-[失效] WCBA 山西竹叶青酒VS山东赤水河酒 解说 19:20  (HTTP Error 604: status code 604)
+[失效] WCBA 山西竹叶青酒VS山东赤水河酒 解说 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970205958
-[失效] WCBA 山西竹叶青酒VS山东赤水河酒 赛场原声 19:20  (HTTP Error 604: status code 604)
+[失效] WCBA 山西竹叶青酒VS山东赤水河酒 赛场原声 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970205979
-[失效] 浙BA 义乌VS台州 赛场原声 19:30  (HTTP Error 604: status code 604)
+[失效] 浙BA 义乌VS台州 赛场原声 19:30  (Remote end closed connection without response)
         http://8.137.121.66:20241/970198979
-[失效] 浙BA 安吉VS宁海 赛场原声 19:30  (HTTP Error 604: status code 604)
+[失效] 浙BA 安吉VS宁海 赛场原声 19:30  (Remote end closed connection without response)
         http://8.137.121.66:20241/970198994
-[失效] CBA 青岛崂山啤酒VS新疆广汇能源 庄宁宇 刘炜 郭维盛 19:00  (HTTP Error 604: status code 604)
+[失效] CBA 青岛崂山啤酒VS新疆广汇能源 庄宁宇 刘炜 郭维盛 19:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970315824
-[失效] 斯诺克 赵心童出战 3号桌 21:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/970315994
-[失效] 斯诺克 赵心童出战 4号桌 21:00  (HTTP Error 604: status code 604)
-        http://8.137.121.66:20241/970316016
-[失效] 斯诺克 赵心童出战 秦正 21:00  (HTTP Error 604: status code 604)
+[失效] CBA 青岛崂山啤酒VS新疆广汇能源 青岛主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315756
+[失效] CBA 青岛崂山啤酒VS新疆广汇能源 新疆主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315729
+[失效] CBA 青岛崂山啤酒VS新疆广汇能源 赛场原声 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315703
+[失效] CBA 深圳马可波罗VS山东高速 吕程 巩晓彬 周鹏 19:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315899
+[失效] CBA 深圳马可波罗VS山东高速 深圳主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315877
+[失效] CBA 深圳马可波罗VS山东高速 山东主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315858
+[失效] CBA 深圳马可波罗VS山东高速 赛场原声 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315842
+[失效] 斯诺克 赵心童出战 范争一vs吉尔伯特 解说：秦正 21:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316081
-[失效] 斯诺克 赵心童出战 麦特威 21:00  (HTTP Error 604: status code 604)
+[失效] 斯诺克 赵心童出战 范争一vs吉尔伯特 粤语解说：麦特威 21:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316100
-[失效] 短道速滑世界巡回赛 韩国首尔站 2 解说 23:05  (HTTP Error 604: status code 604)
+[失效] 斯诺克 赵心童出战 范争一vs吉尔伯特 解说：柏林 21:00  (timed out)
+        http://8.137.121.66:20241/970316111
+[失效] 斯诺克 赵心童出战 范争一vs吉尔伯特 1号桌 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315946
+[失效] 斯诺克 赵心童出战 范争一vs吉尔伯特 2号桌 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315962
+[失效] 斯诺克 赵心童出战 范争一vs吉尔伯特 3号桌 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315994
+[失效] 斯诺克 赵心童出战 范争一vs吉尔伯特 4号桌 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316016
+[失效] 短道速滑世界巡回赛 韩国首尔站 2 解说 23:05  (Remote end closed connection without response)
         http://8.137.121.66:20241/970413130
-[失效] 国王杯 欧罗巴VS马拉加 孙雨轩 01:45  (HTTP Error 604: status code 604)
+[失效] 国王杯 萨莫拉VS皇家贝蒂斯 兰子非 01:45  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970290135
+[失效] 国王杯 萨莫拉VS皇家贝蒂斯 赛场原声 01:45  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970290166
+[失效] 国王杯 欧罗巴VS马拉加 孙雨轩 01:45  (Remote end closed connection without response)
         http://8.137.121.66:20241/970289115
-[失效] 斯诺克 希金斯、墨菲出战 3号桌 03:00  (HTTP Error 604: status code 604)
+[失效] 国王杯 欧罗巴VS马拉加 赛场原声 01:45  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970290010
+[失效] 斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 解说：朱峰立 03:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316256
+[失效] 斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 1号桌 03:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316171
+[失效] 斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 2号桌 03:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316197
+[失效] 斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 3号桌 03:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316206
-[失效] 斯诺克 希金斯、墨菲出战 4号桌 03:00  (HTTP Error 604: status code 604)
+[失效] 斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 4号桌 03:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316230
-[失效] 意大利杯 博洛尼亚VS巴勒莫 乔迁 03:45  (HTTP Error 604: status code 604)
+[失效] 斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 AI智慧观赛 03:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316247
+[失效] 意大利杯 博洛尼亚VS巴勒莫 乔迁 03:45  (Remote end closed connection without response)
         http://8.137.121.66:20241/970260253
-[失效] 国王杯 安特克拉VS比利亚雷亚尔 张天翼 03:45  (HTTP Error 604: status code 604)
+[失效] 意大利杯 博洛尼亚VS巴勒莫 赛场原声 03:45  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970260268
+[失效] 意大利杯 博洛尼亚VS巴勒莫 智能解说 03:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970281146
+[失效] 国王杯 皇家萨拉戈萨VS巴塞罗那 张昊泽 03:45  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970290241
+[失效] 国王杯 皇家萨拉戈萨VS巴塞罗那 赛场原声 03:45  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970290278
+[失效] 国王杯 卡塔赫纳VS塞维利亚 李霄 03:45  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970290420
+[失效] 国王杯 卡塔赫纳VS塞维利亚 赛场原声 03:45  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970290449
+[失效] 国王杯 安特克拉VS比利亚雷亚尔 张天翼 03:45  (Remote end closed connection without response)
         http://8.137.121.66:20241/970290573
-[失效] 咪咕体育日报 undefined 咪咕体育日报 第273期 08:00  (HTTP Error 604: status code 604)
+[失效] 国王杯 安特克拉VS比利亚雷亚尔 赛场原声 03:45  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970290683
+[失效] 咪咕体育日报 undefined 咪咕体育日报 第273期 08:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/969918485
-[失效] 美国网球公开赛 精彩回顾：安德列娃 vs 高芙 安德列娃 vs 高芙 12:00  (HTTP Error 604: status code 604)
+[失效] NBA 骑士VS马刺 庄宁宇 刘炜 陈正昊 08:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970287088
+[失效] NBA 骑士VS马刺 王晓晨 08:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970287112
+[失效] NBA 骑士VS马刺 英文原声 08:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970287134
+[失效] NBA 骑士VS马刺 智能字幕 08:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970354268
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 1号桌 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429326
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 2号桌 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429344
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 3号桌 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429364
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 4号桌 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429421
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 5号桌 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429445
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 6号桌 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429463
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 7号桌 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429506
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 8号桌 09:00  (timed out)
+        http://8.137.121.66:20241/970429524
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 9号桌 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429532
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 10号桌 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429590
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 11号桌 09:00  (timed out)
+        http://8.137.121.66:20241/970429613
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 12号桌 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429638
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 13号桌 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429693
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 14号桌 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429711
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 16号桌 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429761
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 王政 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429777
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 15号桌 09:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429845
+[失效] NBA 开拓者VS掘金 孙博 丁彦雨航 周鹏 11:30  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970287320
+[失效] NBA 开拓者VS掘金 邢晨 11:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970287379
+[失效] NBA 开拓者VS掘金 英文原声 11:55  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970287415
+[失效] 美国网球公开赛 精彩回顾：安德列娃 vs 高芙 安德列娃 vs 高芙 12:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970292450
-[失效] 美国网球公开赛 精彩回顾：安德列娃 vs 高芙 赛场原声 12:00  (HTTP Error 604: status code 604)
+[失效] 美国网球公开赛 精彩回顾：安德列娃 vs 高芙 赛场原声 12:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970292466
-[失效] 美国网球公开赛 精彩回顾：兹维列夫 vs 范德尚舒普 兹维列夫 vs 范德尚舒普 17:00  (HTTP Error 604: status code 604)
+[失效] 美国网球公开赛 精彩回顾：兹维列夫 vs 范德尚舒普 兹维列夫 vs 范德尚舒普 17:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970292491
-[失效] 美国网球公开赛 精彩回顾：兹维列夫 vs 范德尚舒普 赛场原声 17:00  (HTTP Error 604: status code 604)
+[失效] 美国网球公开赛 精彩回顾：兹维列夫 vs 范德尚舒普 赛场原声 17:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970292511
-[失效] 斯诺克 第二轮下午场 2号桌 18:00  (HTTP Error 604: status code 604)
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 1号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970429863
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 2号桌 17:00  (timed out)
+        http://8.137.121.66:20241/970430085
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 3号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430116
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 4号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430146
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 5号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430162
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 6号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430179
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 7号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430234
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 8号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430271
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 9号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430321
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 10号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430375
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 11号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430397
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 12号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430443
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 13号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430494
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 14号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430525
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 15号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430554
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 16号桌 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430599
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 赵曦 17:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970430630
+[失效] 斯诺克 第二轮下午场 2号桌 18:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970314878
-[失效] WCBA 广东奥普特VS武汉盛帆黄鹤 赛场原声 19:20  (HTTP Error 604: status code 604)
+[失效] WCBA 广东奥普特VS武汉盛帆黄鹤 赛场原声 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970205710
-[失效] WCBA 大连文体旅VS江苏南钢 解说 19:20  (HTTP Error 604: status code 604)
+[失效] WCBA 大连文体旅VS江苏南钢 解说 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970206057
-[失效] WCBA 大连文体旅VS江苏南钢 赛场原声 19:20  (HTTP Error 604: status code 604)
+[失效] WCBA 大连文体旅VS江苏南钢 赛场原声 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970206077
-[失效] WCBA 厦门银行VS广西中桂金海 解说 19:20  (HTTP Error 604: status code 604)
+[失效] WCBA 厦门银行VS广西中桂金海 解说 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970206028
-[失效] WCBA 厦门银行VS广西中桂金海 赛场原声 19:20  (HTTP Error 604: status code 604)
+[失效] WCBA 厦门银行VS广西中桂金海 赛场原声 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970206036
-[失效] WCBA 石家庄英励VS四川远达美乐 解说 19:20  (HTTP Error 604: status code 604)
+[失效] WCBA 石家庄英励VS四川远达美乐 解说 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970205757
-[失效] WCBA 石家庄英励VS四川远达美乐 赛场原声 19:20  (HTTP Error 604: status code 604)
+[失效] WCBA 石家庄英励VS四川远达美乐 赛场原声 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970205768
-[失效] 浙BA 苍南VS临海 赛场原声 19:30  (HTTP Error 604: status code 604)
+[失效] 浙BA 苍南VS临海 赛场原声 19:30  (Remote end closed connection without response)
         http://8.137.121.66:20241/970413700
-[失效] 浙BA 杭州VS宁波 赛场原声 19:30  (HTTP Error 604: status code 604)
+[失效] 浙BA 杭州VS宁波 赛场原声 19:30  (Remote end closed connection without response)
         http://8.137.121.66:20241/970413710
-[失效] 浙BA 永康VS金华 赛场原声 19:30  (HTTP Error 604: status code 604)
+[失效] 浙BA 永康VS金华 赛场原声 19:30  (Remote end closed connection without response)
         http://8.137.121.66:20241/970413716
-[失效] CBA 广州智都集团VS四川锦城 刘圳展 19:20  (HTTP Error 604: status code 604)
+[失效] CBA 广州智都集团VS四川锦城 刘圳展 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316010
-[失效] CBA 辽宁本钢VS北京首钢 连睿 巩晓彬 杨鸣 19:00  (HTTP Error 604: status code 604)
+[失效] CBA 广州智都集团VS四川锦城 广州主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315964
+[失效] CBA 广州智都集团VS四川锦城 四川主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315940
+[失效] CBA 广州智都集团VS四川锦城 赛场原声 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315916
+[失效] CBA 辽宁本钢VS北京首钢 连睿 巩晓彬 杨鸣 19:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316149
-[失效] CBA 南京同曦宙光VS长白山恩都里 邵化谦 丁彦雨航 季孟年 19:00  (HTTP Error 604: status code 604)
+[失效] CBA 辽宁本钢VS北京首钢 辽宁主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316117
+[失效] CBA 辽宁本钢VS北京首钢 北京主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316093
+[失效] CBA 辽宁本钢VS北京首钢 赛场原声 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316048
+[失效] CBA 南京同曦宙光VS长白山恩都里 邵化谦 丁彦雨航 季孟年 19:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316242
-[失效] CBA 山西汾酒VS天津先行者 石楷文 19:20  (HTTP Error 604: status code 604)
+[失效] CBA 南京同曦宙光VS长白山恩都里 南京主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316209
+[失效] CBA 南京同曦宙光VS长白山恩都里 吉林主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316196
+[失效] CBA 南京同曦宙光VS长白山恩都里 赛场原声 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316174
+[失效] CBA 上海久事VS宁波町渥 蔡凯臣 王润陶 19:20  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316345
+[失效] CBA 上海久事VS宁波町渥 上海主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316295
+[失效] CBA 上海久事VS宁波町渥 宁波主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316275
+[失效] CBA 上海久事VS宁波町渥 赛场原声 19:25  (timed out)
+        http://8.137.121.66:20241/970316259
+[失效] CBA 山西汾酒VS天津先行者 石楷文 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316433
-[失效] WCBA 新疆天山VS河南豫光金铅 解说 19:50  (HTTP Error 604: status code 604)
+[失效] CBA 山西汾酒VS天津先行者 山西主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316388
+[失效] CBA 山西汾酒VS天津先行者 天津主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316373
+[失效] CBA 山西汾酒VS天津先行者 赛场原声 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316353
+[失效] CBA 江苏肯帝亚VS浙江浙商证券 徐秦威 19:20  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316522
+[失效] CBA 江苏肯帝亚VS浙江浙商证券 江苏主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316490
+[失效] CBA 江苏肯帝亚VS浙江浙商证券 浙证主队 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316468
+[失效] CBA 江苏肯帝亚VS浙江浙商证券 赛场原声 19:25  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970316459
+[失效] WCBA 新疆天山VS河南豫光金铅 解说 19:50  (Remote end closed connection without response)
         http://8.137.121.66:20241/970205796
-[失效] WCBA 新疆天山VS河南豫光金铅 赛场原声 19:50  (HTTP Error 604: status code 604)
+[失效] WCBA 新疆天山VS河南豫光金铅 赛场原声 19:50  (Remote end closed connection without response)
         http://8.137.121.66:20241/970205809
-[失效] 斯诺克 第二轮晚场 3号桌 21:00  (HTTP Error 604: status code 604)
+[失效] 斯诺克 第二轮晚场 2号桌 21:00  (Remote end closed connection without response)
+        http://8.137.121.66:20241/970315082
+[失效] 斯诺克 第二轮晚场 3号桌 21:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970315095
-[失效] 斯诺克 第二轮晚场 4号桌 21:00  (HTTP Error 604: status code 604)
+[失效] 斯诺克 第二轮晚场 4号桌 21:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970315133
 [失效] 中国教育1台  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.57:8152
 [失效] 中国教育2台  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.54:4120
+[失效] 中国教育4台  (HTTP Error 503: Client limit reached)
+        http://123.118.61.80:8686/rtp/239.3.1.56:4120
 [失效] 淘电影  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.250:8001
 [失效] 淘剧场  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.95:8001
 [失效] 淘4K  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.249:8001
-[失效] 淘娱乐  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.100:8001
 [失效] 淘BABY  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.238:8001
 [失效] 淘萌宠  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.102:8001
 [失效] 金鹰纪实  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.58:8156
-[失效] 纪实科教  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.115:8000
 [失效] 睛彩青少  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.127:8001
 [失效] 睛彩竞技  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.125:8001
+[失效] 睛彩篮球  (HTTP Error 503: Client limit reached)
+        http://123.118.61.80:8686/rtp/239.3.1.126:8001
 [失效] 睛彩广场舞  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.128:8001
 [失效] 茶频道  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.165:8001
+[失效] 卡酷少儿  (HTTP Error 503: Client limit reached)
+        http://123.118.61.80:8686/rtp/239.3.1.189:8000
+[失效] 卡酷少儿  (HTTP Error 403: Forbidden)
+        http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s10.m3u8
 [失效] 金鹰卡通  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.51:9252
 [失效] 中国交通  (HTTP Error 503: Client limit reached)
@@ -380,8 +1034,6 @@ dotv 直播源可用性检测报告
         http://123.118.61.80:8686/rtp/239.3.1.195:9024
 [失效] 华数热播剧场  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.194:9020
-[失效] 华数军旅剧场  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.68:4120
 [失效] 华数城市剧场  (HTTP Error 503: Client limit reached)
         http://123.118.61.80:8686/rtp/239.3.1.67:4120
 [失效] 华数武侠剧场  (HTTP Error 503: Client limit reached)
@@ -394,4 +1046,8 @@ dotv 直播源可用性检测报告
         http://123.118.61.80:8686/rtp/239.3.1.80:4120
 [失效] 黑龙江视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1736.m3u8
+[失效] BRTV纪实科教  (HTTP Error 403: Forbidden)
+        http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s3.m3u8
+[失效] BRTV新闻  (HTTP Error 403: Forbidden)
+        http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s9.m3u8
 
