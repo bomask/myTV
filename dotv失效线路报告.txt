@@ -3,89 +3,67 @@ dotv 直播源可用性检测报告
 探测并发 64 | 超时 7s
 注意: HTTP 探测仅验证地址可达, 不代表画面内容一定正常。
 
-===== 卫视 ===== 失效 77 条
+===== 卫视 ===== 失效 52 条
 [失效] 湖南卫视4K  (HTTP Error 403: Forbidden)
         http://45.192.97.170:8880/play/20.m3u8
-[失效] 东方卫视4K  (<urlopen error timed out>)
-        http://45.192.97.170:8880/play/10115.m3u8
 [失效] 东方卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/651632648
-[失效] 东方卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.136:8032
 [失效] 东方卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1714.m3u8
-[失效] 东方卫视  (<urlopen error timed out>)
-        http://45.192.97.170:8880/play/1856.m3u8
 [失效] 江苏卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/623899368
-[失效] 江苏卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.135:8028
-[失效] 江苏卫视  (timed out)
-        http://175.15.14.142:4022/udp/239.76.251.89:9000
+[失效] 江苏卫视  (HTTP Error 429: Too Many Requests)
+        http://45.192.97.170:8880/play/1716.m3u8
 [失效] 广东卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/608831231
-[失效] 广东卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.142:8048
 [失效] 广东卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1718.m3u8
 [失效] 北京卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/630287636
-[失效] 北京卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.241:8000
+[失效] 北京卫视  (HTTP Error 429: Too Many Requests)
+        http://45.192.97.170:8880/play/1713.m3u8
 [失效] 辽宁卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/630291707
-[失效] 辽宁卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.210:8056
 [失效] 辽宁卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1723.m3u8
 [失效] 河北卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/962042070
-[失效] 河北卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.148:8072
+[失效] 河北卫视  (Remote end closed connection without response)
+        http://220.169.100.41:10087/udp/239.76.252.199:9000
+[失效] 河北卫视  (HTTP Error 429: Too Many Requests)
+        http://45.192.97.170:8880/play/1724.m3u8
 [失效] 江西卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/783847495
-[失效] 江西卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.123:8164
 [失效] 江西卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1726.m3u8
-[失效] 河南卫视  (Remote end closed connection without response)
+[失效] 河南卫视  (timed out)
         http://8.137.121.66:20241/790187291
 [失效] 河南卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1725.m3u8
 [失效] 陕西卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/738910838
-[失效] 陕西卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.41:8140
 [失效] 大湾区卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/608917627
 [失效] 湖北卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/947472496
-[失效] 湖北卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.138:8044
 [失效] 湖北卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1730.m3u8
 [失效] 吉林卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/947472500
-[失效] 吉林卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.240:8172
 [失效] 吉林卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1735.m3u8
+[失效] 吉林卫视  (timed out)
+        http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_JILIN-HQ/G_JILIN-HQ.m3u8
 [失效] 青海卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/947472506
-[失效] 青海卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.44:8184
 [失效] 青海卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1734.m3u8
-[失效] 东南卫视  (timed out)
+[失效] 东南卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/849116810
-[失效] 东南卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.156:8148
-[失效] 东南卫视  (HTTP Error 405: Not Allowed)
+[失效] 东南卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1732.m3u8
 [失效] 海南卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/947472502
-[失效] 海南卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.45:8304
 [失效] 海南卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1733.m3u8
 [失效] 海南卫视  (HTTP Error 404: Not Found)
@@ -96,70 +74,42 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/956904896
 [失效] 兵团卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/956923145
-[失效] 兵团卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.144:4120
 [失效] 宁夏卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/738910535
-[失效] 宁夏卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.46:8124
 [失效] 重庆卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/738910914
 [失效] 重庆卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1728.m3u8
 [失效] 三沙卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/961023778
-[失效] 三沙卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.155:4120
 [失效] 黑龙江卫视  (Remote end closed connection without response)
         http://8.137.121.66:20241/738906901
-[失效] 黑龙江卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.133:8016
-[失效] 湖南卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.132:8012
-[失效] 湖南卫视  (HTTP Error 429: Too Many Requests)
+[失效] 湖南卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/1717.m3u8
-[失效] 浙江卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.137:8036
+[失效] 湖南卫视  (timed out)
+        http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_HUNAN-HQ/G_HUNAN-HQ.m3u8
 [失效] 浙江卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1715.m3u8
 [失效] 深圳卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1719.m3u8
-[失效] 广西卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.39:8300
 [失效] 广西卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1731.m3u8
 [失效] 四川卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1727.m3u8
-[失效] 贵州卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.149:8076
+[失效] 四川卫视  (timed out)
+        http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_SICHUAN-HQ/G_SICHUAN-HQ.m3u8
 [失效] 贵州卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1729.m3u8
-[失效] 云南卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.26:8108
 [失效] 天津卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1720.m3u8
-[失效] 安徽卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.211:8064
+[失效] 天津卫视  (timed out)
+        http://shangyan-livod-cdn.cmsrict.com/gitv_live/G_TIANJIN-HQ/G_TIANJIN-HQ.m3u8
 [失效] 安徽卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1721.m3u8
-[失效] 山东卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.209:8052
 [失效] 山东卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1722.m3u8
-[失效] 内蒙古卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.43:8176
-[失效] 山西卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.42:8172
-[失效] 甘肃卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.49:8188
-[失效] 新疆卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.48:8160
-[失效] 西藏卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.47:8164
-[失效] 山东教育卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.52:4120
 
-===== 央视 ===== 失效 61 条
+===== 央视 ===== 失效 45 条
 [失效] CCTV1综合  (Remote end closed connection without response)
         http://8.137.121.66:20241/608807420
 [失效] CCTV2财经  (Remote end closed connection without response)
@@ -170,7 +120,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/631780421
 [失效] CCTV5体育  (Remote end closed connection without response)
         http://8.137.121.66:20241/641886683
-[失效] CCTV5+体育赛事  (timed out)
+[失效] CCTV5+体育赛事  (Remote end closed connection without response)
         http://8.137.121.66:20241/641886773
 [失效] CCTV6电影  (Remote end closed connection without response)
         http://8.137.121.66:20241/624878396
@@ -186,7 +136,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/667987558
 [失效] CCTV12社会与法  (Remote end closed connection without response)
         http://8.137.121.66:20241/673168185
-[失效] CCTV13新闻  (timed out)
+[失效] CCTV13新闻  (Remote end closed connection without response)
         http://8.137.121.66:20241/608807423
 [失效] CCTV14少儿  (Remote end closed connection without response)
         http://8.137.121.66:20241/624878440
@@ -196,19 +146,15 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/673168256
 [失效] CCTV4欧洲  (Remote end closed connection without response)
         http://8.137.121.66:20241/608807419
-[失效] CCTV4欧洲  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.213:4220
 [失效] CCTV4美洲  (Remote end closed connection without response)
         http://8.137.121.66:20241/608807416
-[失效] CCTV4美洲  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.214:4220
 [失效] CGTN外语纪录  (Remote end closed connection without response)
         http://8.137.121.66:20241/609006487
 [失效] CGTN阿拉伯语  (Remote end closed connection without response)
         http://8.137.121.66:20241/609154345
 [失效] CGTN西班牙语  (Remote end closed connection without response)
         http://8.137.121.66:20241/609006450
-[失效] CGTN法语  (timed out)
+[失效] CGTN法语  (Remote end closed connection without response)
         http://8.137.121.66:20241/609006476
 [失效] CGTN俄语  (Remote end closed connection without response)
         http://8.137.121.66:20241/609006446
@@ -216,74 +162,46 @@ dotv 直播源可用性检测报告
         http://45.192.97.170:8880/play/1851.m3u8
 [失效] CGTN  (Remote end closed connection without response)
         http://8.137.121.66:20241/609017205
-[失效] CCTV1  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.129:8008
 [失效] CCTV1  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1695.m3u8
-[失效] CCTV2  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.60:8084
+[失效] CCTV2  (<urlopen error timed out>)
+        http://220.169.109.72:802/udp/239.76.253.152:9000
 [失效] CCTV2  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1696.m3u8
 [失效] CCTV3  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1697.m3u8
-[失效] CCTV4  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.105:8092
 [失效] CCTV4  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1698.m3u8
 [失效] CCTV5  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1699.m3u8
-[失效] CCTV5+  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.130:8004
 [失效] CCTV5+  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1700.m3u8
-[失效] CCTV6  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.174:8001
 [失效] CCTV6  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1701.m3u8
-[失效] CCTV7  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.61:8104
-[失效] CCTV8  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.175:8001
+[失效] CCTV7  (HTTP Error 429: Too Many Requests)
+        http://45.192.97.170:8880/play/1702.m3u8
 [失效] CCTV8  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1703.m3u8
-[失效] CCTV9  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.62:8112
 [失效] CCTV9  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1704.m3u8
-[失效] CCTV10  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.63:8116
 [失效] CCTV10  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1705.m3u8
-[失效] CCTV11  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.152:8120
 [失效] CCTV11  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1706.m3u8
-[失效] CCTV12  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.64:8124
 [失效] CCTV12  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1707.m3u8
-[失效] CCTV13  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.124:8128
-[失效] CCTV13  (HTTP Error 429: Too Many Requests)
+[失效] CCTV13  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/1708.m3u8
-[失效] CCTV14  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.65:8132
 [失效] CCTV14  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1709.m3u8
-[失效] CCTV15  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.153:8136
 [失效] CCTV15  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1710.m3u8
-[失效] CCTV16  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.184:8001
-[失效] CCTV16  (HTTP Error 404: Not Found)
+[失效] CCTV16  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1711.m3u8
-[失效] CCTV17  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.151:8144
-[失效] CCTV17  (HTTP Error 429: Too Many Requests)
+[失效] CCTV17  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/1712.m3u8
 
-===== 其他 ===== 失效 383 条
+===== 其他 ===== 失效 349 条
 [失效] 老故事  (Remote end closed connection without response)
         http://8.137.121.66:20241/884121956
 [失效] 发现之旅  (Remote end closed connection without response)
@@ -322,7 +240,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/639731818
 [失效] 连云港新闻综合  (Remote end closed connection without response)
         http://8.137.121.66:20241/639731715
-[失效] 宿迁新闻综合  (timed out)
+[失效] 宿迁新闻综合  (Remote end closed connection without response)
         http://8.137.121.66:20241/639731832
 [失效] 徐州新闻综合  (Remote end closed connection without response)
         http://8.137.121.66:20241/639731747
@@ -356,7 +274,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/962067526
 [失效] 海南广播电视总台少儿频道  (Remote end closed connection without response)
         http://8.137.121.66:20241/962067523
-[失效] 广东珠江频道  (timed out)
+[失效] 广东珠江频道  (Remote end closed connection without response)
         http://8.137.121.66:20241/639731952
 [失效] 吉林生活频道  (Remote end closed connection without response)
         http://8.137.121.66:20241/968553133
@@ -382,8 +300,6 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/958475359
 [失效] 快乐垂钓  (Remote end closed connection without response)
         http://8.137.121.66:20241/961930263
-[失效] 快乐垂钓  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.164:8001
 [失效] 建党105周年巡礼  (Remote end closed connection without response)
         http://8.137.121.66:20241/713600957
 [失效] 经典香港电影  (Remote end closed connection without response)
@@ -408,7 +324,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/923287339
 [失效] 山东教育  (Remote end closed connection without response)
         http://8.137.121.66:20241/609154353
-[失效] 书画频道  (timed out)
+[失效] 书画频道  (Remote end closed connection without response)
         http://8.137.121.66:20241/968663920
 [失效] 熊猫频道01高清  (Remote end closed connection without response)
         http://8.137.121.66:20241/609158151
@@ -436,8 +352,6 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/629942228
 [失效] 嘉佳卡通  (Remote end closed connection without response)
         http://8.137.121.66:20241/614952364
-[失效] 嘉佳卡通  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.147:9268
 [失效] 经典动画大集合  (Remote end closed connection without response)
         http://8.137.121.66:20241/629942219
 [失效] 新动力量创一流  (Remote end closed connection without response)
@@ -480,7 +394,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/970393949
 [失效] 意甲 那不勒斯VSAC米兰 全场回放（涂远、李彦） 03:30  (Remote end closed connection without response)
         http://8.137.121.66:20241/970394256
-[失效] 意甲 那不勒斯VSAC米兰 全场回放（AI智慧观赛） 03:30  (timed out)
+[失效] 意甲 那不勒斯VSAC米兰 全场回放（AI智慧观赛） 03:30  (Remote end closed connection without response)
         http://8.137.121.66:20241/970394529
 [失效] NBA 篮网VS凯尔特人 全场回放（李嘉伟） 03:55  (Remote end closed connection without response)
         http://8.137.121.66:20241/970395083
@@ -490,13 +404,13 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/970398811
 [失效] NBA 雷霆VS猛龙 全场回放（英文原声） 04:25  (Remote end closed connection without response)
         http://8.137.121.66:20241/970398510
-[失效] NBA 步行者VS活塞 全场回放（王琰博） 05:55  (timed out)
+[失效] NBA 步行者VS活塞 全场回放（王琰博） 05:55  (Remote end closed connection without response)
         http://8.137.121.66:20241/970398804
 [失效] NBA 步行者VS活塞 全场回放（英文原声） 05:55  (Remote end closed connection without response)
         http://8.137.121.66:20241/970398888
 [失效] NBA 公牛VS火箭 全场回放（李天宇、于德豪、陈正昊、刘潇涵） 06:55  (Remote end closed connection without response)
         http://8.137.121.66:20241/970400265
-[失效] NBA 公牛VS火箭 全场回放（周鹏） 06:55  (timed out)
+[失效] NBA 公牛VS火箭 全场回放（周鹏） 06:55  (Remote end closed connection without response)
         http://8.137.121.66:20241/970400262
 [失效] NBA 公牛VS火箭 全场回放（英文原声） 06:55  (Remote end closed connection without response)
         http://8.137.121.66:20241/970400180
@@ -516,7 +430,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/970415219
 [失效] Jr. NBA 广东四强赛-珊蒂泉外国语vs大沥高中 全场回放 16:30  (Remote end closed connection without response)
         http://8.137.121.66:20241/970416559
-[失效] 美国网球公开赛 精彩回顾：佩古拉 vs 纳瓦罗 【回放】佩古拉2-1纳瓦罗（单文强） 17:00  (Remote end closed connection without response)
+[失效] 美国网球公开赛 精彩回顾：佩古拉 vs 纳瓦罗 【回放】佩古拉2-1纳瓦罗（单文强） 17:00  (timed out)
         http://8.137.121.66:20241/967446274
 [失效] NBA经典赛事 NBA精彩重播：火箭vs公牛 全场回放（李天宇、于德豪、陈正昊、刘潇涵） 18:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970400265
@@ -554,9 +468,9 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/970420575
 [失效] CBA 长白山恩都里VS浙江浙商证券 全场回放（徐秦威） 19:25  (Remote end closed connection without response)
         http://8.137.121.66:20241/970419709
-[失效] CBA 长白山恩都里VS浙江浙商证券 全场回放（陈涛） 19:25  (timed out)
+[失效] CBA 长白山恩都里VS浙江浙商证券 全场回放（陈涛） 19:25  (Remote end closed connection without response)
         http://8.137.121.66:20241/970420531
-[失效] CBA 长白山恩都里VS浙江浙商证券 全场回放（赛场原声） 19:25  (timed out)
+[失效] CBA 长白山恩都里VS浙江浙商证券 全场回放（赛场原声） 19:25  (Remote end closed connection without response)
         http://8.137.121.66:20241/970420514
 [失效] CBA 辽宁本钢VS天津先行者 全场回放（姜帆、刘铁、佳依） 19:25  (Remote end closed connection without response)
         http://8.137.121.66:20241/970420064
@@ -584,7 +498,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/970420307
 [失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】吴宜泽4-3刘宏宇（秦正） 21:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970423638
-[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】吴宜泽4-3刘宏宇（麦特威） 21:00  (timed out)
+[失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】吴宜泽4-3刘宏宇（麦特威） 21:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970423645
 [失效] 斯诺克 吴宜泽4-3刘宏宇 周跃龙逆转晋级 【回放】肖国栋1-4江俊（柏林） 21:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970421153
@@ -640,7 +554,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/970427456
 [失效] 英超 赫尔城VS托特纳姆热刺 全场回放（AI智慧观赛） 03:55  (Remote end closed connection without response)
         http://8.137.121.66:20241/970427665
-[失效] 英超 赫尔城VS托特纳姆热刺 全场回放（智能解说） 03:55  (Remote end closed connection without response)
+[失效] 英超 赫尔城VS托特纳姆热刺 全场回放（智能解说） 03:55  (timed out)
         http://8.137.121.66:20241/970427591
 [失效] 西甲 西班牙人VS塞尔塔 全场回放（周楚雄） 03:55  (Remote end closed connection without response)
         http://8.137.121.66:20241/970427643
@@ -652,9 +566,9 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/970433099
 [失效] NBA 魔术VS76人 全场回放（莫俊祺） 07:55  (Remote end closed connection without response)
         http://8.137.121.66:20241/970432411
-[失效] NBA 魔术VS76人 全场回放（洪荒） 07:55  (timed out)
+[失效] NBA 魔术VS76人 全场回放（洪荒） 07:55  (Remote end closed connection without response)
         http://8.137.121.66:20241/970432466
-[失效] NBA 魔术VS76人 全场回放（英文原声） 07:55  (timed out)
+[失效] NBA 魔术VS76人 全场回放（英文原声） 07:55  (Remote end closed connection without response)
         http://8.137.121.66:20241/970433424
 [失效] NBA 活塞VS篮网 全场回放（罗森） 07:55  (Remote end closed connection without response)
         http://8.137.121.66:20241/970433148
@@ -762,7 +676,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/970316081
 [失效] 斯诺克 赵心童出战 范争一vs吉尔伯特 粤语解说：麦特威 21:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316100
-[失效] 斯诺克 赵心童出战 范争一vs吉尔伯特 解说：柏林 21:00  (timed out)
+[失效] 斯诺克 赵心童出战 范争一vs吉尔伯特 解说：柏林 21:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316111
 [失效] 斯诺克 赵心童出战 范争一vs吉尔伯特 1号桌 21:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970315946
@@ -790,7 +704,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/970316197
 [失效] 斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 3号桌 03:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316206
-[失效] 斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 4号桌 03:00  (Remote end closed connection without response)
+[失效] 斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 4号桌 03:00  (timed out)
         http://8.137.121.66:20241/970316230
 [失效] 斯诺克 张安达vs赵翰洋 希金斯、墨菲出战 AI智慧观赛 03:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316247
@@ -836,13 +750,13 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/970429463
 [失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 7号桌 09:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970429506
-[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 8号桌 09:00  (timed out)
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 8号桌 09:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970429524
 [失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 9号桌 09:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970429532
 [失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 10号桌 09:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970429590
-[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 11号桌 09:00  (timed out)
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 11号桌 09:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970429613
 [失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 12号桌 09:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970429638
@@ -854,7 +768,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/970429761
 [失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 王政 09:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970429777
-[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 15号桌 09:00  (Remote end closed connection without response)
+[失效] 全国乒乓球锦标赛 男女团小组赛第1轮、男女单资格赛第1轮 15号桌 09:00  (timed out)
         http://8.137.121.66:20241/970429845
 [失效] NBA 开拓者VS掘金 孙博 丁彦雨航 周鹏 11:30  (Remote end closed connection without response)
         http://8.137.121.66:20241/970287320
@@ -872,7 +786,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/970292511
 [失效] 全国乒乓球锦标赛 男女团小组赛第2轮 1号桌 17:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970429863
-[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 2号桌 17:00  (timed out)
+[失效] 全国乒乓球锦标赛 男女团小组赛第2轮 2号桌 17:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970430085
 [失效] 全国乒乓球锦标赛 男女团小组赛第2轮 3号桌 17:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970430116
@@ -956,7 +870,7 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/970316295
 [失效] CBA 上海久事VS宁波町渥 宁波主队 19:25  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316275
-[失效] CBA 上海久事VS宁波町渥 赛场原声 19:25  (timed out)
+[失效] CBA 上海久事VS宁波町渥 赛场原声 19:25  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316259
 [失效] CBA 山西汾酒VS天津先行者 石楷文 19:20  (Remote end closed connection without response)
         http://8.137.121.66:20241/970316433
@@ -984,70 +898,6 @@ dotv 直播源可用性检测报告
         http://8.137.121.66:20241/970315095
 [失效] 斯诺克 第二轮晚场 4号桌 21:00  (Remote end closed connection without response)
         http://8.137.121.66:20241/970315133
-[失效] 中国教育1台  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.57:8152
-[失效] 中国教育2台  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.54:4120
-[失效] 中国教育4台  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.56:4120
-[失效] 淘电影  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.250:8001
-[失效] 淘剧场  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.95:8001
-[失效] 淘4K  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.249:8001
-[失效] 淘BABY  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.238:8001
-[失效] 淘萌宠  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.102:8001
-[失效] 金鹰纪实  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.58:8156
-[失效] 睛彩青少  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.127:8001
-[失效] 睛彩竞技  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.125:8001
-[失效] 睛彩篮球  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.126:8001
-[失效] 睛彩广场舞  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.128:8001
-[失效] 茶频道  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.165:8001
-[失效] 卡酷少儿  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.189:8000
-[失效] 卡酷少儿  (HTTP Error 403: Forbidden)
-        http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s10.m3u8
-[失效] 金鹰卡通  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.51:9252
-[失效] 中国交通  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.188:8001
-[失效] 华数4K  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.236:2000
-[失效] 华数星影  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.94:4120
-[失效] 华数动作影院  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.92:4120
-[失效] 华数喜剧影院  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.91:4120
-[失效] 华数家庭影院  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.93:4120
-[失效] 华数经典电影  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.195:9024
-[失效] 华数热播剧场  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.194:9020
-[失效] 华数城市剧场  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.67:4120
-[失效] 华数武侠剧场  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.90:4120
-[失效] 华数魅力时尚  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.196:9012
-[失效] 华数少儿动画  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.199:9000
-[失效] 华数动画  (HTTP Error 503: Client limit reached)
-        http://123.118.61.80:8686/rtp/239.3.1.80:4120
 [失效] 黑龙江视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1736.m3u8
-[失效] BRTV纪实科教  (HTTP Error 403: Forbidden)
-        http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s3.m3u8
-[失效] BRTV新闻  (HTTP Error 403: Forbidden)
-        http://43.132.81.161:80/brtv-play.v.btime.com/live/btv_sn_20170706_s9.m3u8
 
