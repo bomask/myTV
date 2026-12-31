@@ -3,113 +3,129 @@ dotv 直播源可用性检测报告
 探测并发 64 | 超时 7s
 注意: HTTP 探测仅验证地址可达, 不代表画面内容一定正常。
 
-===== 卫视 ===== 失效 158 条
+===== 卫视 ===== 失效 175 条
 [失效] 湖南卫视4K  (HTTP Error 403: Forbidden)
         http://45.192.97.170:8880/play/20.m3u8
+[失效] 东方卫视  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350226.m3u8
 [失效] 东方卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.136:8032
 [失效] 东方卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.218:5146
+        http://1.203.174.137:8180/udp/225.1.8.45:8032
 [失效] 东方卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.31:5002
 [失效] 东方卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1714.m3u8
 [失效] 东方卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427352.m3u8
+[失效] 江苏卫视  (The read operation timed out)
+        http://45.192.97.170:8880/play/350227.m3u8
 [失效] 江苏卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.135:8028
 [失效] 江苏卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.18:5146
-[失效] 江苏卫视  (HTTP Error 503: Client limit reached)
-        http://117.9.45.2:4022/rtp/225.1.1.126:5002
+        http://1.203.174.137:8180/udp/225.1.8.44:8028
 [失效] 江苏卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1716.m3u8
 [失效] 江苏卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427351.m3u8
+[失效] 广东卫视  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350228.m3u8
 [失效] 广东卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.142:8048
 [失效] 广东卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.19:5146
-[失效] 广东卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.152:5146
-[失效] 广东卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.166:5146
+        http://1.203.174.137:8180/udp/225.1.8.49:8048
 [失效] 广东卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1718.m3u8
 [失效] 广东卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427356.m3u8
+[失效] 北京卫视  (The read operation timed out)
+        http://45.192.97.170:8880/play/350229.m3u8
 [失效] 北京卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.241:8000
-[失效] 北京卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.4:5146
-[失效] 北京卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.151:5146
+        http://1.203.174.137:8180/rtp/225.1.8.21:8002
 [失效] 北京卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1713.m3u8
 [失效] 北京卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427350.m3u8
+[失效] 辽宁卫视  (The read operation timed out)
+        http://45.192.97.170:8880/play/350230.m3u8
 [失效] 辽宁卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.210:8056
 [失效] 辽宁卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.103:5146
-[失效] 辽宁卫视  (HTTP Error 503: Client limit reached)
-        http://117.9.45.2:4022/rtp/225.1.1.154:5002
+        http://1.203.174.137:8180/udp/225.1.8.51:8056
 [失效] 辽宁卫视  (HTTP Error 503: Client limit reached)
         http://171.83.41.65:4022/rtp/239.69.1.71:10066
 [失效] 辽宁卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1723.m3u8
 [失效] 辽宁卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427367.m3u8
-[失效] 河北卫视  (The read operation timed out)
+[失效] 河北卫视  (<urlopen error [Errno 101] Network is unreachable>)
         http://45.192.97.170:8880/play/350231.m3u8
 [失效] 河北卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.214:5146
+        http://1.203.174.137:8180/udp/225.1.8.76:8002
 [失效] 河北卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.27:5002
 [失效] 河北卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1724.m3u8
 [失效] 河北卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427369.m3u8
+[失效] 江西卫视  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350232.m3u8
+[失效] 江西卫视  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/udp/225.1.8.171:8166
 [失效] 江西卫视  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.12:6290
 [失效] 江西卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.219:5146
-[失效] 江西卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.29:5002
+[失效] 江西卫视  (HTTP Error 503: Client limit reached)
+        http://171.83.41.65:4022/rtp/239.69.1.126:10394
 [失效] 江西卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1726.m3u8
 [失效] 江西卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427366.m3u8
+[失效] 陕西卫视  (The read operation timed out)
+        http://45.192.97.170:8880/play/350233.m3u8
 [失效] 陕西卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.41:8140
+[失效] 陕西卫视  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.154:8140
 [失效] 陕西卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.41:5002
 [失效] 陕西卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427373.m3u8
+[失效] 湖北卫视  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350234.m3u8
 [失效] 湖北卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.138:8044
+[失效] 湖北卫视  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/udp/225.1.8.47:8044
 [失效] 湖北卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.147:5002
 [失效] 湖北卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1730.m3u8
 [失效] 湖北卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427355.m3u8
+[失效] 海峡卫视  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350235.m3u8
+[失效] 农林卫视  (The read operation timed out)
+        http://45.192.97.170:8880/play/350236.m3u8
 [失效] 兵团卫视  (The read operation timed out)
         http://45.192.97.170:8880/play/350237.m3u8
 [失效] 兵团卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.144:4120
+        http://1.203.174.137:8180/rtp/225.1.8.167:4120
 [失效] 兵团卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.57:5002
+[失效] 黑龙江卫视  (The read operation timed out)
+        http://45.192.97.170:8880/play/350238.m3u8
 [失效] 黑龙江卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.133:8016
 [失效] 黑龙江卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.124:5146
+        http://1.203.174.137:8180/udp/225.1.8.42:8016
 [失效] 黑龙江卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427358.m3u8
 [失效] 湖南卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.132:8012
 [失效] 湖南卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.5:5146
+        http://1.203.174.137:8180/udp/225.1.8.41:8012
 [失效] 湖南卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1717.m3u8
 [失效] 湖南卫视  (HTTP Error 404: Not Found)
@@ -117,7 +133,7 @@ dotv 直播源可用性检测报告
 [失效] 浙江卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.137:8036
 [失效] 浙江卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.33:5146
+        http://1.203.174.137:8180/udp/225.1.8.46:8036
 [失效] 浙江卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1715.m3u8
 [失效] 浙江卫视  (HTTP Error 404: Not Found)
@@ -125,17 +141,17 @@ dotv 直播源可用性检测报告
 [失效] 深圳卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.134:8020
 [失效] 深圳卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.3:5146
-[失效] 深圳卫视  (HTTP Error 503: Client limit reached)
-        http://117.9.45.2:4022/rtp/225.1.1.117:5002
-[失效] 深圳卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.130:5146
+        http://1.203.174.137:8180/udp/225.1.8.43:8020
 [失效] 深圳卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1719.m3u8
 [失效] 深圳卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427361.m3u8
-[失效] 广西卫视  (HTTP Error 503: Client limit reached)
+[失效] 广西卫视  (<urlopen error timed out>)
         http://123.118.0.170:8012/rtp/239.3.1.39:8300
+[失效] 广西卫视  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.152:8300
+[失效] 广西卫视  (HTTP Error 503: Client limit reached)
+        http://111.227.202.12:4022/rtp/239.254.200.80:8300
 [失效] 广西卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.81:5002
 [失效] 广西卫视  (HTTP Error 503: Client limit reached)
@@ -145,15 +161,19 @@ dotv 直播源可用性检测报告
 [失效] 广西卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427357.m3u8
 [失效] 东南卫视  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/udp/225.1.8.79:8148
+[失效] 东南卫视  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.13:6291
 [失效] 东南卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.104:5146
+        http://171.83.41.65:4022/rtp/239.69.1.108:10286
 [失效] 东南卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1732.m3u8
 [失效] 东南卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427364.m3u8
-[失效] 海南卫视  (HTTP Error 503: Client limit reached)
+[失效] 海南卫视  (<urlopen error timed out>)
         http://123.118.0.170:8012/rtp/239.3.1.45:8304
+[失效] 海南卫视  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.158:8304
 [失效] 海南卫视  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.125:6288
 [失效] 海南卫视  (HTTP Error 503: Client limit reached)
@@ -165,9 +185,11 @@ dotv 直播源可用性检测报告
 [失效] 海南卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427359.m3u8
 [失效] 河南卫视  (HTTP Error 503: Client limit reached)
-        http://111.227.202.12:4022/rtp/239.254.201.16:7174
+        http://123.118.0.170:8012/rtp/239.3.1.27:8128
 [失效] 河南卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.229:5146
+        http://1.203.174.137:8180/rtp/225.1.8.140:8128
+[失效] 河南卫视  (HTTP Error 503: Client limit reached)
+        http://111.227.202.12:4022/rtp/239.254.201.16:7174
 [失效] 河南卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.61:5002
 [失效] 河南卫视  (HTTP Error 503: Client limit reached)
@@ -176,8 +198,10 @@ dotv 直播源可用性检测报告
         http://45.192.97.170:8880/play/1725.m3u8
 [失效] 河南卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427363.m3u8
+[失效] 四川卫视  (<urlopen error timed out>)
+        http://123.118.0.170:8012/rtp/239.3.1.29:8288
 [失效] 四川卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.215:5146
+        http://1.203.174.137:8180/rtp/225.1.8.142:8288
 [失效] 四川卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.123:5002
 [失效] 四川卫视  (HTTP Error 503: Client limit reached)
@@ -187,9 +211,7 @@ dotv 直播源可用性检测报告
 [失效] 四川卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427362.m3u8
 [失效] 重庆卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.162:5146
-[失效] 重庆卫视  (HTTP Error 503: Client limit reached)
-        http://117.9.45.2:4022/rtp/225.1.1.155:5002
+        http://1.203.174.137:8180/udp/225.1.8.172:8162
 [失效] 重庆卫视  (HTTP Error 503: Client limit reached)
         http://171.83.41.65:4022/rtp/239.69.1.149:10530
 [失效] 重庆卫视  (HTTP Error 429: Too Many Requests)
@@ -197,19 +219,19 @@ dotv 直播源可用性检测报告
 [失效] 重庆卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427360.m3u8
 [失效] 贵州卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.149:8076
-[失效] 贵州卫视  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.20:6315
 [失效] 贵州卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.221:5146
+        http://117.9.45.2:4022/rtp/225.1.2.28:5002
+[失效] 贵州卫视  (HTTP Error 503: Client limit reached)
+        http://171.83.41.65:4022/rtp/239.69.1.150:10536
 [失效] 贵州卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1729.m3u8
 [失效] 贵州卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427365.m3u8
-[失效] 云南卫视  (HTTP Error 503: Client limit reached)
+[失效] 云南卫视  (<urlopen error timed out>)
         http://123.118.0.170:8012/rtp/239.3.1.26:8108
 [失效] 云南卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.253.43.37:5146
+        http://1.203.174.137:8180/rtp/225.1.8.139:8108
 [失效] 云南卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.61:5002
 [失效] 云南卫视  (HTTP Error 404: Not Found)
@@ -217,13 +239,9 @@ dotv 直播源可用性检测报告
 [失效] 天津卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.141:1234
 [失效] 天津卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.141:5146
+        http://1.203.174.137:8180/udp/225.1.8.48:8044
 [失效] 天津卫视  (HTTP Error 503: Client limit reached)
         http://171.83.41.65:4022/rtp/239.69.1.68:10048
-[失效] 天津卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.182:5146
-[失效] 天津卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.131:5146
 [失效] 天津卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1720.m3u8
 [失效] 天津卫视  (HTTP Error 404: Not Found)
@@ -231,7 +249,7 @@ dotv 直播源可用性检测报告
 [失效] 安徽卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.211:8064
 [失效] 安徽卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.92:5146
+        http://1.203.174.137:8180/udp/225.1.8.52:8064
 [失效] 安徽卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.127:5002
 [失效] 安徽卫视  (HTTP Error 503: Client limit reached)
@@ -241,19 +259,19 @@ dotv 直播源可用性检测报告
 [失效] 安徽卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427368.m3u8
 [失效] 山东卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.209:8052
-[失效] 山东卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.142:5146
+        http://1.203.174.137:8180/udp/225.1.8.50:8052
 [失效] 山东卫视  (HTTP Error 503: Client limit reached)
         http://171.83.41.65:4022/rtp/239.69.1.69:10054
 [失效] 山东卫视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1722.m3u8
 [失效] 山东卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427370.m3u8
-[失效] 吉林卫视  (HTTP Error 503: Client limit reached)
+[失效] 吉林卫视  (<urlopen error timed out>)
         http://123.118.0.170:8012/rtp/239.3.1.240:8172
 [失效] 吉林卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.111:5146
+        http://1.203.174.137:8180/rtp/225.1.8.153:8200
+[失效] 吉林卫视  (HTTP Error 503: Client limit reached)
+        http://111.227.202.12:4022/rtp/239.254.201.15:6339
 [失效] 吉林卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.26:5002
 [失效] 吉林卫视  (HTTP Error 503: Client limit reached)
@@ -262,18 +280,28 @@ dotv 直播源可用性检测报告
         http://45.192.97.170:8880/play/1735.m3u8
 [失效] 吉林卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427372.m3u8
-[失效] 内蒙古卫视  (HTTP Error 503: Client limit reached)
+[失效] 内蒙古卫视  (<urlopen error timed out>)
         http://123.118.0.170:8012/rtp/239.3.1.43:8176
 [失效] 内蒙古卫视  (HTTP Error 503: Client limit reached)
-        http://117.9.45.2:4022/rtp/225.1.1.32:5002
+        http://1.203.174.137:8180/rtp/225.1.8.156:8176
+[失效] 内蒙古卫视  (HTTP Error 503: Client limit reached)
+        http://111.227.202.12:4022/rtp/239.254.200.84:8176
 [失效] 内蒙古卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427375.m3u8
+[失效] 宁夏卫视  (HTTP Error 503: Client limit reached)
+        http://123.118.0.170:8012/rtp/239.3.1.46:8124
+[失效] 宁夏卫视  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.159:8124
 [失效] 宁夏卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.56:5002
 [失效] 宁夏卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427374.m3u8
-[失效] 山西卫视  (HTTP Error 503: Client limit reached)
+[失效] 山西卫视  (<urlopen error timed out>)
         http://123.118.0.170:8012/rtp/239.3.1.42:8172
+[失效] 山西卫视  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.155:8172
+[失效] 山西卫视  (HTTP Error 503: Client limit reached)
+        http://111.227.202.12:4022/rtp/239.254.200.83:8172
 [失效] 山西卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.50:5002
 [失效] 山西卫视  (HTTP Error 404: Not Found)
@@ -281,11 +309,9 @@ dotv 直播源可用性检测报告
 [失效] 甘肃卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.49:8188
 [失效] 甘肃卫视  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.189:5146
+        http://1.203.174.137:8180/rtp/225.1.8.162:8188
 [失效] 甘肃卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.30:5002
-[失效] 青海卫视  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.44:8184
 [失效] 青海卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.54:5002
 [失效] 青海卫视  (HTTP Error 429: Too Many Requests)
@@ -295,6 +321,8 @@ dotv 直播源可用性检测报告
 [失效] 新疆卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.48:8160
 [失效] 新疆卫视  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.161:8160
+[失效] 新疆卫视  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.200.89:8160
 [失效] 新疆卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.35:5002
@@ -303,15 +331,21 @@ dotv 直播源可用性检测报告
 [失效] 西藏卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.47:8164
 [失效] 西藏卫视  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.160:8164
+[失效] 西藏卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.51:5002
 [失效] 西藏卫视  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427379.m3u8
 [失效] 三沙卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.155:4120
 [失效] 三沙卫视  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.78:4120
+[失效] 三沙卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.181:5002
 [失效] 山东教育卫视  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.52:4120
+[失效] 山东教育卫视  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.190:4120
 [失效] 山东教育卫视  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.118:5002
 [失效] 凤凰卫视中文台  (HTTP Error 503: Client limit reached)
@@ -321,75 +355,119 @@ dotv 直播源可用性检测报告
 [失效] 凤凰卫视电影台  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.1:5214
 
-===== 央视 ===== 失效 122 条
+===== 央视 ===== 失效 136 条
+[失效] CCTV1综合  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350207.m3u8
 [失效] CCTV1综合  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427323.m3u8
+[失效] CCTV2财经  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350208.m3u8
 [失效] CCTV2财经  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427324.m3u8
+[失效] CCTV3综艺  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350209.m3u8
 [失效] CCTV3综艺  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427325.m3u8
+[失效] CCTV4中文国际  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350210.m3u8
 [失效] CCTV4中文国际  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427326.m3u8
-[失效] CCTV4欧洲  (HTTP Error 503: Client limit reached)
+[失效] CCTV4欧洲  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350211.m3u8
+[失效] CCTV4欧洲  (<urlopen error timed out>)
         http://123.118.0.170:8012/rtp/239.3.1.213:4220
 [失效] CCTV4欧洲  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.205:4220
-[失效] CCTV4美洲  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.214:4220
+[失效] CCTV4美洲  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350212.m3u8
 [失效] CCTV4美洲  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.206:4220
+[失效] CCTV5体育  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350213.m3u8
 [失效] CCTV5体育  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427327.m3u8
+[失效] CCTV5+体育赛事  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350214.m3u8
 [失效] CCTV5+体育赛事  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427328.m3u8
+[失效] CCTV6电影  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350215.m3u8
 [失效] CCTV6电影  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427329.m3u8
+[失效] CCTV7国防军事  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350216.m3u8
 [失效] CCTV7国防军事  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427330.m3u8
+[失效] CCTV8电视剧  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350217.m3u8
 [失效] CCTV8电视剧  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427331.m3u8
+[失效] CCTV9纪录  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350218.m3u8
 [失效] CCTV9纪录  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427332.m3u8
+[失效] CCTV10科教  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350219.m3u8
 [失效] CCTV10科教  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427333.m3u8
+[失效] CCTV11戏曲  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350220.m3u8
 [失效] CCTV11戏曲  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427334.m3u8
+[失效] CCTV12社会与法  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350221.m3u8
 [失效] CCTV12社会与法  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427335.m3u8
+[失效] CCTV13新闻  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350222.m3u8
 [失效] CCTV13新闻  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427336.m3u8
+[失效] CCTV14少儿  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350223.m3u8
 [失效] CCTV14少儿  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427337.m3u8
+[失效] CCTV15音乐  (<urlopen error [Errno 101] Network is unreachable>)
+        http://45.192.97.170:8880/play/350224.m3u8
 [失效] CCTV15音乐  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427338.m3u8
+[失效] CCTV17农业农村  (The read operation timed out)
+        http://45.192.97.170:8880/play/350225.m3u8
 [失效] CCTV17农业农村  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427340.m3u8
 [失效] CCTV1  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.129:8008
 [失效] CCTV1  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.144:5146
-[失效] CCTV1  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1695.m3u8
+        http://1.203.174.137:8180/rtp/225.1.8.1:8008
+[失效] CCTV1  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.33:8002
+[失效] CCTV1  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.53:8060
+[失效] CCTV1  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.81:8176
+[失效] CCTV1  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.126:8002
+[失效] CCTV1  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.210:8068
 [失效] CCTV2  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.60:8084
-[失效] CCTV2  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.158:5146
+        http://1.203.174.137:8180/rtp/225.1.8.2:8084
 [失效] CCTV2  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.133:5002
-[失效] CCTV2  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1696.m3u8
+[失效] CCTV3  (HTTP Error 503: Client limit reached)
+        http://123.118.0.170:8012/rtp/239.3.1.172:8001
+[失效] CCTV3  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.88:8000
 [失效] CCTV3  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.152:7205
 [失效] CCTV3  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.169:5146
-[失效] CCTV3  (HTTP Error 503: Client limit reached)
-        http://117.9.45.2:4022/rtp/225.1.1.158:5002
+        http://171.83.41.65:4022/rtp/239.69.1.122:10370
 [失效] CCTV3  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1697.m3u8
 [失效] CCTV4  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.163:5146
+        http://1.203.174.137:8180/rtp/225.1.8.4:8092
 [失效] CCTV4  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.150:5002
+[失效] CCTV4  (HTTP Error 503: Client limit reached)
+        http://171.83.41.65:4022/rtp/239.69.1.138:10466
 [失效] CCTV4  (HTTP Error 503: Client limit reached)
         http://171.83.41.65:4022/rtp/239.69.1.231:11028
 [失效] CCTV4  (HTTP Error 503: Client limit reached)
@@ -397,27 +475,35 @@ dotv 直播源可用性检测报告
 [失效] CCTV4  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1698.m3u8
 [失效] CCTV5  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.170:5146
-[失效] CCTV5  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1699.m3u8
+        http://123.118.0.170:8012/rtp/239.3.1.173:8001
+[失效] CCTV5  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.89:8000
+[失效] CCTV5  (HTTP Error 503: Client limit reached)
+        http://111.227.202.12:4022/rtp/239.254.201.153:7206
+[失效] CCTV5  (HTTP Error 503: Client limit reached)
+        http://117.9.45.2:4022/rtp/225.1.1.160:5002
+[失效] CCTV5  (HTTP Error 503: Client limit reached)
+        http://171.83.41.65:4022/rtp/239.69.1.123:10376
 [失效] CCTV5+  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.130:8004
 [失效] CCTV5+  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.87:5146
+        http://1.203.174.137:8180/rtp/225.1.8.20:8004
 [失效] CCTV5+  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.31:5146
-[失效] CCTV5+  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1700.m3u8
+        http://117.9.45.2:4022/rtp/225.1.1.121:5002
 [失效] CCTV6  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.171:5146
+        http://123.118.0.170:8012/rtp/239.3.1.174:8001
 [失效] CCTV6  (HTTP Error 503: Client limit reached)
-        http://117.9.45.2:4022/rtp/225.1.1.195:5002
+        http://1.203.174.137:8180/rtp/225.1.8.84:8000
+[失效] CCTV6  (HTTP Error 503: Client limit reached)
+        http://111.227.202.12:4022/rtp/239.254.201.154:7207
+[失效] CCTV6  (HTTP Error 503: Client limit reached)
+        http://171.83.41.65:4022/rtp/239.69.1.124:10382
 [失效] CCTV6  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1701.m3u8
 [失效] CCTV7  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.61:8104
 [失效] CCTV7  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.138:5146
+        http://1.203.174.137:8180/rtp/225.1.8.7:8104
 [失效] CCTV7  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.138:5002
 [失效] CCTV7  (HTTP Error 429: Too Many Requests)
@@ -425,33 +511,27 @@ dotv 直播源可用性检测报告
 [失效] CCTV8  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.175:8001
 [失效] CCTV8  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.172:5146
+        http://111.227.202.12:4022/rtp/239.254.201.155:7208
 [失效] CCTV8  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.196:5002
-[失效] CCTV8  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1703.m3u8
+[失效] CCTV8  (HTTP Error 503: Client limit reached)
+        http://171.83.41.65:4022/rtp/239.69.1.125:10388
 [失效] CCTV9  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.135:5146
+        http://123.118.0.170:8012/rtp/239.3.1.62:8112
 [失效] CCTV9  (HTTP Error 503: Client limit reached)
-        http://171.83.41.65:4022/rtp/239.69.1.104:10262
+        http://1.203.174.137:8180/rtp/225.1.8.9:8112
 [失效] CCTV9  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1704.m3u8
 [失效] CCTV10  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.63:8116
-[失效] CCTV10  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.134:5146
-[失效] CCTV10  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.140:5002
-[失效] CCTV10  (HTTP Error 503: Client limit reached)
-        http://171.83.41.65:4022/rtp/239.69.1.105:10268
 [失效] CCTV10  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1705.m3u8
 [失效] CCTV11  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.152:8120
 [失效] CCTV11  (HTTP Error 503: Client limit reached)
-        http://111.227.202.12:4022/rtp/239.254.201.123:8120
+        http://1.203.174.137:8180/rtp/225.1.8.73:8120
 [失效] CCTV11  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.238:5146
+        http://111.227.202.12:4022/rtp/239.254.201.123:8120
 [失效] CCTV11  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.192:5002
 [失效] CCTV11  (HTTP Error 503: Client limit reached)
@@ -461,37 +541,27 @@ dotv 直播源可用性检测报告
 [失效] CCTV12  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.64:8124
 [失效] CCTV12  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.136:5146
+        http://1.203.174.137:8180/rtp/225.1.8.12:8124
 [失效] CCTV12  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.142:5002
-[失效] CCTV12  (HTTP Error 503: Client limit reached)
-        http://171.83.41.65:4022/rtp/239.69.1.106:10274
-[失效] CCTV12  (HTTP Error 429: Too Many Requests)
-        http://45.192.97.170:8880/play/1707.m3u8
+[失效] CCTV13  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.168:8130
 [失效] CCTV13  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.200.9:8264
-[失效] CCTV13  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.253.43.196:5146
 [失效] CCTV13  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.193:5002
 [失效] CCTV13  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1708.m3u8
 [失效] CCTV14  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.65:8132
-[失效] CCTV14  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.161:5146
+        http://1.203.174.137:8180/rtp/225.1.8.14:8132
 [失效] CCTV14  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.144:5002
-[失效] CCTV14  (HTTP Error 503: Client limit reached)
-        http://171.83.41.65:4022/rtp/239.69.1.107:10280
 [失效] CCTV14  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1709.m3u8
 [失效] CCTV15  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.153:8136
+        http://1.203.174.137:8180/rtp/225.1.8.74:8136
 [失效] CCTV15  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.124:8136
-[失效] CCTV15  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.239:5146
 [失效] CCTV15  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.194:5002
 [失效] CCTV15  (HTTP Error 503: Client limit reached)
@@ -499,33 +569,25 @@ dotv 直播源可用性检测报告
 [失效] CCTV15  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1710.m3u8
 [失效] CCTV16  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.184:8001
-[失效] CCTV16  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.165:5146
-[失效] CCTV16  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.237:5002
 [失效] CCTV16  (HTTP Error 503: Client limit reached)
         http://171.83.41.65:4022/rtp/239.69.1.247:11124
 [失效] CCTV16  (HTTP Error 503: Client limit reached)
         http://171.83.41.65:4022/rtp/239.69.1.249:11136
-[失效] CCTV16  (HTTP Error 404: Not Found)
-        http://45.192.97.170:8880/play/1711.m3u8
+[失效] CCTV17  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.17:8144
 [失效] CCTV17  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.120:8144
-[失效] CCTV17  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.121:5146
 [失效] CCTV17  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.52:5002
 [失效] CCTV17  (HTTP Error 503: Client limit reached)
         http://171.83.41.65:4022/rtp/239.69.1.152:10548
-[失效] CCTV17  (HTTP Error 404: Not Found)
+[失效] CCTV17  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1712.m3u8
 [失效] CCTV4K  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.67:6000
 [失效] CCTV4K  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.194:5146
-[失效] CCTV4K  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.174:5146
+        http://171.83.41.65:4022/rtp/239.69.1.12:9712
 [失效] CCTV16奥林匹克  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427339.m3u8
 [失效] CGTN  (HTTP Error 404: Not Found)
@@ -546,7 +608,7 @@ dotv 直播源可用性检测报告
         http://45.192.97.170:8880/play/427348.m3u8
 [失效] CCTV怀旧剧场  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427349.m3u8
-[失效] CCTV世界地理  ([Errno 104] Connection reset by peer)
+[失效] CCTV世界地理  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427383.m3u8
 [失效] CCTV风云音乐  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427384.m3u8
@@ -554,20 +616,20 @@ dotv 直播源可用性检测报告
         http://45.192.97.170:8880/play/427385.m3u8
 [失效] CCTV风云足球  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427386.m3u8
-[失效] CCTV高尔夫·网球  ([Errno 104] Connection reset by peer)
+[失效] CCTV高尔夫·网球  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427387.m3u8
 [失效] CCTV女性时尚  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427388.m3u8
-[失效] CCTV央视文化精品  (HTTP Error 404: Not Found)
+[失效] CCTV央视文化精品  ([Errno 104] Connection reset by peer)
         http://45.192.97.170:8880/play/427389.m3u8
-[失效] CCTV央视台球  (HTTP Error 404: Not Found)
+[失效] CCTV央视台球  ([Errno 104] Connection reset by peer)
         http://45.192.97.170:8880/play/427390.m3u8
-[失效] CCTV电视指南  ([Errno 104] Connection reset by peer)
+[失效] CCTV电视指南  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427391.m3u8
-[失效] CCTV卫生健康  (HTTP Error 404: Not Found)
+[失效] CCTV卫生健康  ([Errno 104] Connection reset by peer)
         http://45.192.97.170:8880/play/427392.m3u8
 
-===== 其他 ===== 失效 312 条
+===== 其他 ===== 失效 338 条
 [失效] NBA 尼克斯VS马刺 全场回放（刘圳展、郭维盛、徐咏、王羽希） 00:55  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/427209.m3u8
 [失效] NBA 尼克斯VS马刺 全场回放（王晓晨） 00:55  (HTTP Error 404: Not Found)
@@ -588,15 +650,15 @@ dotv 直播源可用性检测报告
         http://45.192.97.170:8880/play/444350.m3u8
 [失效] NBA 湖人VS76人 全场回放（英文原声） 05:55  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/444351.m3u8
-[失效] NBA 湖人VS76人 全场回放（AI字幕） 05:55  (HTTP Error 404: Not Found)
+[失效] NBA 湖人VS76人 全场回放（AI字幕） 05:55  ([Errno 104] Connection reset by peer)
         http://45.192.97.170:8880/play/444352.m3u8
 [失效] NBA 森林狼VS雷霆 全场回放（孙博、王润陶、马健、拜月宁） 08:55  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/444353.m3u8
 [失效] NBA 森林狼VS雷霆 全场回放（英文原声） 08:55  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/444354.m3u8
-[失效] 江湖狂想·咪咕自制垂钓IP 分站赛·黑龙江双鸭山站抢先看 2026江湖狂想·咪咕自制垂钓分站赛·黑龙江双鸭山站抢先看全场回放（官方解说）#江湖狂想 09:00  ([Errno 104] Connection reset by peer)
+[失效] 江湖狂想·咪咕自制垂钓IP 分站赛·黑龙江双鸭山站抢先看 2026江湖狂想·咪咕自制垂钓分站赛·黑龙江双鸭山站抢先看全场回放（官方解说）#江湖狂想 09:00  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/444355.m3u8
-[失效] 全国青少年三大球运动会 男排 5-8名排位赛 湖北vs山东 2026全国青少年三大球运动会男排5-8排位赛：湖北0-3山东（赛场原声） 09:50  ([Errno 104] Connection reset by peer)
+[失效] 全国青少年三大球运动会 男排 5-8名排位赛 湖北vs山东 2026全国青少年三大球运动会男排5-8排位赛：湖北0-3山东（赛场原声） 09:50  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/444356.m3u8
 [失效] 全国青少年三大球运动会 女排 7-8名排位赛 河南vs浙江 2026全国青少年三大球运动会女排7-8名：河南3-2浙江（赛场原声） 09:50  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/444357.m3u8
@@ -606,7 +668,7 @@ dotv 直播源可用性检测报告
         http://45.192.97.170:8880/play/444359.m3u8
 [失效] 咪咕3X3篮球联赛 咪咕3x3全国总决赛day1下午 嘉宾天团就位 丁彦雨航领衔助阵咪咕3X3决赛 15:00  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/444360.m3u8
-[失效] 咪咕3X3篮球联赛 咪咕3x3全国总决赛day1下午 大区冠军集结北京 决战咪咕3X3全国总决赛 15:00  (HTTP Error 404: Not Found)
+[失效] 咪咕3X3篮球联赛 咪咕3x3全国总决赛day1下午 大区冠军集结北京 决战咪咕3X3全国总决赛 15:00  ([Errno 104] Connection reset by peer)
         http://45.192.97.170:8880/play/444361.m3u8
 [失效] NBA 勇士VS掘金 全场回放（徐秦威、于德豪、陈正昊、刘潇涵） 11:25  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/444362.m3u8
@@ -614,7 +676,7 @@ dotv 直播源可用性检测报告
         http://45.192.97.170:8880/play/444363.m3u8
 [失效] NBA 勇士VS掘金 全场回放（英文原声） 11:25  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/444364.m3u8
-[失效] 全国青少年三大球运动会 女篮 7-8名排位赛 重庆vs四川 2026全国青少年三大球运动会女篮7-8排位赛全场回放：重庆83:62四川（赛场原声） 11:20  (HTTP Error 404: Not Found)
+[失效] 全国青少年三大球运动会 女篮 7-8名排位赛 重庆vs四川 2026全国青少年三大球运动会女篮7-8排位赛全场回放：重庆83:62四川（赛场原声） 11:20  ([Errno 104] Connection reset by peer)
         http://45.192.97.170:8880/play/444365.m3u8
 [失效] 日本B联赛 岛根须佐之男魔术VS佐贺气球人 26/27赛季日本B联赛常规赛全场回放：岛根须佐之男魔术vs佐贺气球人（赛场原声） 12:10  (HTTP Error 404: Not Found)
         http://45.192.97.170:8880/play/444366.m3u8
@@ -981,8 +1043,6 @@ dotv 直播源可用性检测报告
 [失效] 兵器科技  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.225:7249
 [失效] 兵器科技  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.253.43.9:5146
-[失效] 兵器科技  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.166:5002
 [失效] 兵器科技  (HTTP Error 503: Client limit reached)
         http://171.83.41.65:4022/rtp/239.69.1.79:10114
@@ -1003,8 +1063,6 @@ dotv 直播源可用性检测报告
 [失效] 怀旧剧场  ('ascii' codec can't encode characters in position 29-30: ord)
         http://111.227.202.12:4022/rtp/239.254.201.220:7256上海
 [失效] 怀旧剧场  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.253.43.5:5146
-[失效] 怀旧剧场  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.173:5002
 [失效] 第一剧场  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.218:7258
@@ -1015,13 +1073,9 @@ dotv 直播源可用性检测报告
 [失效] 女性时尚  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.228:7255
 [失效] 女性时尚  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.253.43.8:5146
-[失效] 女性时尚  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.172:5002
 [失效] 世界地理  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.226:7254
-[失效] 世界地理  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.253.43.7:5146
 [失效] 世界地理  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.171:5002
 [失效] 世界地理  (HTTP Error 503: Client limit reached)
@@ -1049,55 +1103,83 @@ dotv 直播源可用性检测报告
 [失效] 中国教育1台  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.57:8152
 [失效] 中国教育1台  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.222:5146
+        http://1.203.174.137:8180/udp/225.1.8.32:8152
+[失效] 中国教育1台  (HTTP Error 503: Client limit reached)
+        http://171.83.41.65:4022/rtp/239.69.1.110:10298
+[失效] 中国教育2台  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.193:4120
 [失效] 中国教育4台  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.56:4120
 [失效] 中国教育4台  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.253.43.40:5146
+        http://1.203.174.137:8180/rtp/225.1.8.195:4120
 [失效] 早期教育  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.230:7253
 [失效] 早期教育  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.0.180:5146
-[失效] 早期教育  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.207:5002
+[失效] CHC动作电影  (HTTP Error 503: Client limit reached)
+        http://117.9.45.2:4022/rtp/225.1.1.215:5002
 [失效] CHC动作电影  (HTTP Error 503: Client limit reached)
         http://171.83.41.65:4022/rtp/239.69.1.242:11094
 [失效] CHC家庭影院  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.213:5002
 [失效] CHC家庭影院  (HTTP Error 503: Client limit reached)
         http://171.83.41.65:4022/rtp/239.69.1.243:11100
+[失效] CHC影迷电影  (HTTP Error 503: Client limit reached)
+        http://117.9.45.2:4022/rtp/225.1.1.214:5002
+[失效] CHC影迷电影  (HTTP Error 503: Client limit reached)
+        http://171.83.41.65:4022/rtp/239.69.1.241:11088
 [失效] 淘电影  (<urlopen error timed out>)
         http://123.118.0.170:8012/rtp/239.3.1.250:8001
+[失效] 淘电影  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.38:8002
 [失效] 淘剧场  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.95:8001
-[失效] 淘4K  (HTTP Error 503: Client limit reached)
+[失效] 淘剧场  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.37:8002
+[失效] 淘4K  (<urlopen error timed out>)
         http://123.118.0.170:8012/rtp/239.3.1.249:8001
-[失效] 淘BABY  (HTTP Error 503: Client limit reached)
+[失效] 淘4K  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.211:8002
+[失效] 淘娱乐  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.61:8002
+[失效] 淘BABY  (<urlopen error timed out>)
         http://123.118.0.170:8012/rtp/239.3.1.238:8001
+[失效] 淘BABY  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.36:8002
+[失效] 淘萌宠  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.63:8002
+[失效] 重温经典  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.39:8002
 [失效] 金鹰纪实  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.58:8156
 [失效] 金鹰纪实  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.31:8156
+[失效] 金鹰纪实  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.124:5002
+[失效] 纪实科教  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/udp/225.1.8.105:8002
 [失效] 睛彩青少  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.127:8001
-[失效] 睛彩青少  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.22:5146
 [失效] 睛彩篮球  (HTTP Error 503: Client limit reached)
-        http://14.154.149.22:4022/udp/239.77.1.21:5146
+        http://123.118.0.170:8012/rtp/239.3.1.126:8001
 [失效] 睛彩广场舞  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.128:8001
 [失效] 魅力足球  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.137:5002
 [失效] 快乐垂钓  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.164:8001
+        http://1.203.174.137:8180/rtp/225.1.8.71:8002
 [失效] 快乐垂钓  (HTTP Error 503: Client limit reached)
         http://171.83.41.65:4022/rtp/239.69.1.142:10488
+[失效] 茶频道  (HTTP Error 503: Client limit reached)
+        http://123.118.0.170:8012/rtp/239.3.1.165:8001
+[失效] 茶频道  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.72:8002
 [失效] 茶频道  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.2.19:5002
 [失效] 茶频道  (HTTP Error 503: Client limit reached)
         http://171.83.41.65:4022/rtp/239.69.1.144:10500
-[失效] 汽摩  (HTTP Error 503: Client limit reached)
-        http://117.9.45.2:4022/rtp/225.1.1.205:5002
+[失效] 天元围棋  (HTTP Error 503: Client limit reached)
+        http://111.227.202.12:4022/rtp/239.254.201.156:6270
 [失效] 梨园频道  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.231:7228
 [失效] 梨园频道  (HTTP Error 503: Client limit reached)
@@ -1118,10 +1200,12 @@ dotv 直播源可用性检测报告
         http://111.227.202.12:4022/rtp/239.254.201.200:6356
 [失效] 生活时尚  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.166:6359
+[失效] 生活时尚  (HTTP Error 503: Client limit reached)
+        http://117.9.45.2:4022/rtp/225.1.1.143:5002
 [失效] 都市剧场  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.167:6360
-[失效] 都市剧场  (HTTP Error 503: Client limit reached)
-        http://117.9.45.2:4022/rtp/225.1.1.146:5002
+[失效] 欢笑剧场  (HTTP Error 503: Client limit reached)
+        http://111.227.202.12:4022/rtp/239.254.201.164:6355
 [失效] 欢笑剧场  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.139:5002
 [失效] 游戏风云  (HTTP Error 503: Client limit reached)
@@ -1133,9 +1217,15 @@ dotv 直播源可用性检测报告
 [失效] 金色学堂  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.236:5002
 [失效] 动漫秀场  (HTTP Error 503: Client limit reached)
+        http://111.227.202.12:4022/rtp/239.254.201.165:6358
+[失效] 动漫秀场  (HTTP Error 503: Client limit reached)
         http://117.9.45.2:4022/rtp/225.1.1.134:5002
+[失效] 新动漫  (HTTP Error 503: Client limit reached)
+        http://117.9.45.2:4022/rtp/225.1.1.216:5002
 [失效] 卡酷少儿  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.189:8000
+[失效] 卡酷少儿  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/udp/225.1.8.35:8000
 [失效] 卡酷少儿  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.200.91:9248
 [失效] 卡酷少儿  (HTTP Error 503: Client limit reached)
@@ -1144,6 +1234,8 @@ dotv 直播源可用性检测报告
         http://171.83.41.65:4022/rtp/239.69.1.193:10800
 [失效] 金鹰卡通  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.51:9252
+[失效] 金鹰卡通  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.163:9252
 [失效] 金鹰卡通  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.200.92:9252
 [失效] 金鹰卡通  (HTTP Error 503: Client limit reached)
@@ -1157,6 +1249,8 @@ dotv 直播源可用性检测报告
 [失效] 嘉佳卡通  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.147:9268
 [失效] 嘉佳卡通  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.170:9268
+[失效] 嘉佳卡通  (HTTP Error 503: Client limit reached)
         http://111.227.202.12:4022/rtp/239.254.201.201:7269
 [失效] 中国交通  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.188:8001
@@ -1166,26 +1260,46 @@ dotv 直播源可用性检测报告
         http://117.9.45.2:4022/rtp/225.1.2.57:5002
 [失效] 华数4K  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.236:2000
+[失效] 华数4K  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.80:2000
 [失效] 华数星影  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.94:4120
 [失效] 华数动作影院  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.92:4120
+[失效] 华数动作影院  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.252:4120
 [失效] 华数喜剧影院  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.91:4120
+[失效] 华数喜剧影院  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.251:4120
 [失效] 华数家庭影院  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.93:4120
+[失效] 华数家庭影院  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.253:4120
 [失效] 华数经典电影  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.195:9024
+        http://1.203.174.137:8180/rtp/225.1.8.203:9024
 [失效] 华数热播剧场  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.194:9020
+        http://1.203.174.137:8180/rtp/225.1.8.202:9020
 [失效] 华数军旅剧场  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.68:4120
+        http://1.203.174.137:8180/rtp/225.1.8.228:4120
+[失效] 华数城市剧场  (HTTP Error 503: Client limit reached)
+        http://123.118.0.170:8012/rtp/239.3.1.67:4120
+[失效] 华数城市剧场  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.227:4120
 [失效] 华数武侠剧场  (HTTP Error 503: Client limit reached)
         http://123.118.0.170:8012/rtp/239.3.1.90:4120
+[失效] 华数古装剧场  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.229:4120
 [失效] 华数魅力时尚  (HTTP Error 503: Client limit reached)
-        http://123.118.0.170:8012/rtp/239.3.1.196:9012
-[失效] 华数动画  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.204:9012
+[失效] 华数少儿动画  (HTTP Error 503: Client limit reached)
+        http://123.118.0.170:8012/rtp/239.3.1.199:9000
+[失效] 华数少儿动画  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.207:9000
+[失效] 华数动画  (<urlopen error timed out>)
         http://123.118.0.170:8012/rtp/239.3.1.80:4120
+[失效] 华数动画  (HTTP Error 503: Client limit reached)
+        http://1.203.174.137:8180/rtp/225.1.8.240:4120
 [失效] 黑龙江视  (HTTP Error 429: Too Many Requests)
         http://45.192.97.170:8880/play/1736.m3u8
 [失效] CETV1  (HTTP Error 404: Not Found)
